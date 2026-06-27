@@ -1,0 +1,2370 @@
+[Event "World Senior 50+ 2014"]
+[Site "Katerini GRE"]
+[Date "2014.10.24"]
+[Round "1.5"]
+[White "Gambäck,B"]
+[Black "Bischoff,K"]
+[Result "0-1"]
+[BlackElo "2504"]
+[BlackFideId "4600045"]
+[BlackTitle "GM"]
+[Difficulty "1367"]
+[EventDate "2014.10.24"]
+[FEN "8/p7/1p2p3/2p1n3/P1P2p2/2P2P1k/4BP2/5K2 b - - 7 36"]
+[SetUp "1"]
+[Opening "Queen's pawn"]
+[Variation "Keres defence"]
+[WhiteElo "2109"]
+[WhiteFideId "1703161"]
+
+{ Black to play and win. In puzzle mode the moves are hidden, you can try to find the best moves for both sides and play them on the board. As you enter the correct moves the variations are shown. To see the next move without guessing select the next move button or press the right arrow key. }
+36...Kh2 $1 37.Ke1 Kg2 ( 37...Kg1 $5 ) 38.Bf1+ Kxf3 $19 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.139"]
+[White "Klevets,Ksenia"]
+[Black "Reshetnikov,Ruslan"]
+[Result "0-1"]
+[BlackElo "2106"]
+[BlackFideId "34102768"]
+[Difficulty "1452"]
+[EventDate "2014.10.18"]
+[FEN "rr4k1/p4ppp/2R2n2/4p3/4P3/2N2P2/1q2Q1PP/5RK1 w - - 0 22"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Prins (Moscow) variation"]
+[WhiteElo "1850"]
+[WhiteFideId "24157937"]
+
+{ White to play and win. } 22.Rc8+ $1 Rxc8 23.Qxb2 $18 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.100"]
+[White "Shapiro,Dav"]
+[Black "Androsov,S"]
+[Result "1-0"]
+[BlackElo "2059"]
+[BlackFideId "4102681"]
+[Difficulty "1517"]
+[EventDate "2014.10.18"]
+[FEN "5rk1/p1rqn1pp/bp2pp2/3p4/4PP2/5NPB/PP5P/2QRR1K1 w - - 0 24"]
+[SetUp "1"]
+[Opening "Queen's pawn game"]
+[WhiteElo "2236"]
+[WhiteFideId "24133523"]
+[WhiteTitle "FM"]
+
+{ White to play and win. } 24.Bxe6+ $1 Qxe6 25.Qxc7 $18 1-0
+
+[Event "World Senior 65+ 2014"]
+[Site "Katerini GRE"]
+[Date "2014.10.26"]
+[Round "3.33"]
+[White "Hernandez M.,Emilio Gustavo"]
+[Black "Gromark,Per-Olof"]
+[Result "0-1"]
+[BlackElo "2050"]
+[BlackFideId "1722433"]
+[Difficulty "1533"]
+[EventDate "2014.10.24"]
+[FEN "5bk1/p4p1p/2p2Pp1/8/2bqP3/6P1/PN3Q1P/5BK1 b - - 5 34"]
+[SetUp "1"]
+[Opening "Neo-Gruenfeld, 5.cd"]
+[WhiteElo "1801"]
+[WhiteFideId "3901475"]
+
+{ Black to play and win. } 34...Bc5 $1 35.Nd1 Qxd1 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.137"]
+[White "Zhivotovskaya,Asya"]
+[Black "Belov,Nikita"]
+[Result "0-1"]
+[BlackElo "2106"]
+[BlackFideId "24167177"]
+[Difficulty "1541"]
+[EventDate "2014.10.18"]
+[FEN "1b4k1/p6p/1pp1n3/5pP1/2P3bP/1PB2BN1/P1R2K2/4r3 b - - 3 34"]
+[SetUp "1"]
+[Opening "English opening"]
+[WhiteElo "1775"]
+[WhiteFideId "24166014"]
+
+{ Black to play and win. } 34...Bxg3+ $1 35.Kxg3 Re3 $1 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.133"]
+[White "Bimiev,Ahmad"]
+[Black "Orel,Daniil"]
+[Result "1-0"]
+[BlackElo "1841"]
+[BlackFideId "24164895"]
+[Difficulty "1628"]
+[EventDate "2014.10.18"]
+[FEN "2b3r1/r1p2nqk/1p1p1b1p/pP1P1p2/P1N2P2/3P3R/1BQ3BP/1R5K w - - 1 26"]
+[SetUp "1"]
+[Opening "English"]
+[Variation "Anglo-Dutch defense"]
+[WhiteElo "2090"]
+[WhiteFideId "24102938"]
+
+{ White to play and win. } 26.Rg3 $1 Qh8 27.Rxg8 Kxg8 28.Nxb6 $1 cxb6
+29.Qxc8+ Kh7 30.Qxf5+ $18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.175"]
+[White "Bodnaruk,Svyatoslav"]
+[Black "Sapegin,Yaroslav"]
+[Result "1-0"]
+[BlackElo "1587"]
+[BlackFideId "44168322"]
+[Difficulty "1628"]
+[EventDate "2014.10.18"]
+[FEN "3r3k/p4pp1/1p3b1p/1P1q1Q2/8/7P/5PP1/2B1R1K1 w - - 8 38"]
+[SetUp "1"]
+[Opening "Sicilian defence"]
+[WhiteElo "1633"]
+[WhiteFideId "34171212"]
+
+{ White to play and win. } 38.Re8+ $1 Rxe8 39.Qxd5 Re1+ 40.Kh2 Rxc1 41.Qxf7
+$18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.151"]
+[White "Chursina,Ada"]
+[Black "Kolodkin,Daniil"]
+[Result "0-1"]
+[BlackElo "2072"]
+[BlackFideId "1039776"]
+[Difficulty "1636"]
+[EventDate "2014.10.18"]
+[FEN "R2r2k1/2p2pp1/7p/1PqBn3/2Pp3N/3Pn1P1/3QP2P/6K1 b - - 6 26"]
+[SetUp "1"]
+[Opening "English, Kramnik-Shirov counterattack"]
+[WhiteElo "1583"]
+[WhiteFideId "34135283"]
+
+{ Black to play and win. } 26...Rxa8 27.Bxa8 Qa3 $1 28.Bg2 Qa1+ 29.Kf2 N3g4#
+0-1
+
+[Event "World Senior 50+ 2014"]
+[Site "Katerini GRE"]
+[Date "2014.10.24"]
+[Round "1.4"]
+[White "Sveshnikov,E"]
+[Black "Yasin,H"]
+[Result "1-0"]
+[BlackElo "2138"]
+[BlackFideId "6300170"]
+[Difficulty "1636"]
+[EventDate "2014.10.24"]
+[FEN "4rk2/ppq3pp/4Q3/4N1b1/8/8/nP3PPP/4R1K1 w - - 0 24"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Alapin's variation (2.c3)"]
+[WhiteElo "2517"]
+[WhiteFideId "4100638"]
+[WhiteTitle "GM"]
+
+{ White to play and win. } 24.Ng6+ $1 hxg6 25.Qxe8# 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.175"]
+[White "Bezobrazov,L"]
+[Black "Nuritdinov,Nizomiddin"]
+[Result "1-0"]
+[BlackElo "1898"]
+[BlackFideId "14203820"]
+[Difficulty "1644"]
+[EventDate "2014.10.18"]
+[FEN "2r2rk1/p1q1bppp/bpn1p3/2ppP3/2P5/PP2P1P1/1B1N1P1P/R2QRBK1 w - - 1 16"]
+[SetUp "1"]
+[Opening "English"]
+[Variation "Neo-Catalan declined"]
+[WhiteElo "1579"]
+[WhiteFideId "4152409"]
+
+{ White to play and win. } 16.cxd5 $1 Bxf1 17.d6 $1 Bxd6 18.exd6 Qxd6 19.Nxf1
+$18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.71"]
+[White "Duzhakov,I"]
+[Black "Klyuev,A"]
+[Result "1-0"]
+[BlackElo "2181"]
+[BlackFideId "4194250"]
+[Difficulty "1647"]
+[EventDate "2014.10.18"]
+[FEN "r4rk1/1Bb1q1p1/4p1Q1/2p1n1p1/3p4/1P4P1/P4P1P/R1B1R1K1 w - - 0 22"]
+[SetUp "1"]
+[Opening "Blumenfeld counter-gambit accepted"]
+[WhiteElo "2341"]
+[WhiteFideId "4192516"]
+[WhiteTitle "FM"]
+
+{ White to play and win. } 22.Rxe5 $1 Bxe5 23.Bxa8 Rxa8 24.Qe4 $1 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.175"]
+[White "Bodnaruk,Svyatoslav"]
+[Black "Sapegin,Yaroslav"]
+[Result "1-0"]
+[BlackElo "1587"]
+[BlackFideId "44168322"]
+[Difficulty "1661"]
+[EventDate "2014.10.18"]
+[FEN "3r2k1/pq3ppp/1p3b2/1P6/6Q1/B6P/5PP1/3R2K1 w - - 1 33"]
+[SetUp "1"]
+[Opening "Sicilian defence"]
+[WhiteElo "1633"]
+[WhiteFideId "34171212"]
+
+{ White to play and win. } 33.Rxd8+ Bxd8 34.Qb4 $1 h6 35.Qf8+ Kh7 36.Qxd8
+1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.112"]
+[White "Klukin,Kirill"]
+[Black "Fedoseeva,V"]
+[Result "0-1"]
+[BlackElo "1946"]
+[BlackFideId "4169875"]
+[Difficulty "1662"]
+[EventDate "2014.10.18"]
+[FEN "1r5k/6p1/2Q4p/2P2p2/4p3/p5q1/PP2R3/1K2R3 b - - 0 37"]
+[SetUp "1"]
+[Opening "QGD"]
+[Variation "4.Nf3"]
+[WhiteElo "2234"]
+[WhiteFideId "24199273"]
+
+{ Black to play and win. } 37...Rxb2+ $1 38.Rxb2 ( 38.Ka1 Qe5 ) 38...Qxe1+
+39.Kc2 Qe2+ ( 39...Qf2+ $5 ) 40.Kc1 Qxb2+ $19 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.130"]
+[White "Reshetnikov,Ruslan"]
+[Black "Bezulenko,E"]
+[Result "1-0"]
+[BlackElo "1827"]
+[BlackFideId "24105996"]
+[Difficulty "1670"]
+[EventDate "2014.10.18"]
+[FEN "3r2k1/p1n4R/bp3pp1/8/2P2N2/Q2Bq1P1/6P1/5K2 b - - 0 29"]
+[SetUp "1"]
+[Opening "Nimzo-Indian"]
+[Variation "4.e3 c5, 5.Ne2 (Rubinstein)"]
+[WhiteElo "2106"]
+[WhiteFideId "34102768"]
+
+{ Black to play and win. } 29...Re8 $1 30.Qc3 Kxh7 $19 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.79"]
+[White "Timofeev,Arty"]
+[Black "Egorov,Daniil"]
+[Result "1-0"]
+[BlackElo "1974"]
+[BlackFideId "24171956"]
+[Difficulty "1680"]
+[EventDate "2014.10.18"]
+[FEN "2rb1k2/p4q1r/2p1b1Q1/4Bp2/2P5/1P5P/P4PP1/3RR1K1 w - - 5 27"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Boleslavsky variation"]
+[WhiteElo "2598"]
+[WhiteFideId "4140419"]
+[WhiteTitle "GM"]
+
+{ White to play and win. } 27.Bd6+ Be7 28.Bxe7+ Kxe7 29.Rxe6+ $1 Qxe6
+30.Qxh7+ $18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.23"]
+[Round "6.121"]
+[White "Mikhailov,Ivan"]
+[Black "Ivanov,Sergei V."]
+[Result "1-0"]
+[BlackElo "2146"]
+[BlackFideId "24170003"]
+[Difficulty "1695"]
+[EventDate "2014.10.18"]
+[FEN "2krrb2/1p4p1/p1p3n1/3pP2p/3N4/P4NPP/1P4PK/2R1R3 w - - 3 27"]
+[SetUp "1"]
+[Opening "KP"]
+[Variation "Nimzovich defence"]
+[WhiteElo "1959"]
+[WhiteFideId "24153737"]
+
+{ White to play and win. } 27.Nxc6 $1 bxc6 28.Rxc6+ Kb7 29.Rxg6 $18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.132"]
+[White "Glazov,A"]
+[Black "Khadzhiev,Valery"]
+[Result "0-1"]
+[BlackElo "2134"]
+[BlackFideId "34154601"]
+[Difficulty "1711"]
+[EventDate "2014.10.18"]
+[FEN "kr6/p7/5Pp1/2p1p3/1nqpP1P1/1P4N1/P2Q1R2/1K6 b - - 0 36"]
+[SetUp "1"]
+[Opening "French defence, Steiner variation"]
+[WhiteElo "1887"]
+[WhiteFideId "4192281"]
+
+{ Black to play and win. } 36...Nxa2 $1 37.f7 Qxb3+ 38.Qb2 Nc3+ 0-1
+
+[Event "Tashkent FIDE GP 2014"]
+[Site "Tashkent UZB"]
+[Date "2014.10.26"]
+[Round "5.1"]
+[White "Karjakin,Sergey"]
+[Black "Jobava,Ba"]
+[Result "0-1"]
+[BlackElo "2717"]
+[BlackFideId "13601520"]
+[BlackTitle "GM"]
+[Difficulty "1712"]
+[EventDate "2014.10.21"]
+[FEN "4r1k1/pp3pp1/2p2p2/2P3p1/2QP2q1/1R6/PP2NP1b/4BK2 b - - 6 30"]
+[SetUp "1"]
+[Opening "Caro-Kann"]
+[Variation "two knights variation"]
+[WhiteElo "2767"]
+[WhiteFideId "14109603"]
+[WhiteTitle "GM"]
+
+{ Black to play and win. } 30...Rxe2 $1 31.Rxb7 ( 31.Qxe2 Qg1# ) 31...Re6
+0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.128"]
+[White "Kobzar,A"]
+[Black "Matchenya,Ivan"]
+[Result "1-0"]
+[BlackElo "1659"]
+[BlackFideId "34120120"]
+[Difficulty "1719"]
+[EventDate "2014.10.18"]
+[FEN "4r1k1/1p3p2/r3bQ1p/p1qP2pP/P1P5/8/5PP1/1BR2K1R w - - 0 29"]
+[SetUp "1"]
+[Opening "King's Indian defence"]
+[WhiteElo "2176"]
+[WhiteFideId "14113660"]
+
+{ White to play and win. } 29.Qxh6 $1 ( 29.dxe6 $2 Raxe6 30.Qf3 $2 Qxc4+ $1
+31.Rxc4 Re1# ) 29...Bxd5 30.Qxg5+ Kf8 31.cxd5 $18 ( 31.Qxd5 $5 $18 ) 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.131"]
+[White "Nasibullin,Iskander"]
+[Black "Ivanov,Sergei V."]
+[Result "0-1"]
+[BlackElo "2146"]
+[BlackFideId "24170003"]
+[Difficulty "1719"]
+[EventDate "2014.10.18"]
+[FEN "2rrb1k1/pp2bp1p/4pnp1/3nN1B1/1q1P4/2N2Q2/PP1R1PPP/1BR3K1 b - - 5 19"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Alapin's variation (2.c3)"]
+[WhiteElo "1907"]
+[WhiteFideId "34124273"]
+
+{ Black to play and win. } 19...Ne4 $1 20.Bxe7 Nxd2 $1 21.Bxb4 Nxf3+ 22.Nxf3
+Nxb4 $19 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.27"]
+[White "Timofeev,Arty"]
+[Black "Bublei,P"]
+[Result "1-0"]
+[BlackElo "2339"]
+[BlackFideId "24112593"]
+[BlackTitle "FM"]
+[Difficulty "1723"]
+[EventDate "2014.10.18"]
+[FEN "r4rk1/1p1bbppp/p7/3pqN2/8/1P1QB2P/1PP2RP1/R5K1 w - - 0 21"]
+[SetUp "1"]
+[Opening "Caro-Kann"]
+[Variation "Tartakower (fantasy) variation"]
+[WhiteElo "2598"]
+[WhiteFideId "4140419"]
+[WhiteTitle "GM"]
+
+{ White to play and win. } 21.Qxd5 $1 Qxd5 22.Nxe7+ Kh8 23.Nxd5 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.65"]
+[White "Yandarbiev,R"]
+[Black "Lantini,M"]
+[Result "1-0"]
+[BlackElo "2035"]
+[BlackFideId "801054"]
+[Difficulty "1723"]
+[EventDate "2014.10.18"]
+[FEN "r3r3/1q3pkp/pb1pnnp1/1p2p3/4P3/P1PBBQNP/1P3PP1/R2R2K1 w - - 3 22"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Kan, 5.Bd3"]
+[WhiteElo "2339"]
+[WhiteFideId "4115023"]
+[WhiteTitle "IM"]
+
+{ White to play and win. } 22.Bh6+ $1 Kxh6 23.Qxf6 Ng7 24.Qh4+ Nh5 25.Nxh5
+gxh5 26.Qf6# 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.52"]
+[White "Schekachikhin,Maksim"]
+[Black "Usmanov,V"]
+[Result "0-1"]
+[BlackElo "2427"]
+[BlackFideId "4135741"]
+[BlackTitle "IM"]
+[Difficulty "1728"]
+[EventDate "2014.10.18"]
+[FEN "6r1/3k1q2/4p1Np/pp1pPr2/b1pP3P/P1P1Q3/2PK2R1/6R1 w - - 7 36"]
+[SetUp "1"]
+[Opening "French"]
+[Variation "Winawer, advance, poisoned pawn variation"]
+[WhiteElo "2233"]
+[WhiteFideId "24177830"]
+
+{ White to play and win. } 36.Nf8+ $1 Rxf8 37.Rg7 $18 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.170"]
+[White "Moshkov,Vyacheslav"]
+[Black "Nuritdinov,Nizomiddin"]
+[Result "1-0"]
+[BlackElo "1898"]
+[BlackFideId "14203820"]
+[Difficulty "1737"]
+[EventDate "2014.10.18"]
+[FEN "r2r2k1/3qbp2/pp4p1/3pPb2/P1pP1n1B/2N4P/1P4P1/R1N1QRK1 b - - 0 27"]
+[SetUp "1"]
+[Opening "QGD"]
+[Variation "4.Bg5 Be7"]
+[WhiteFideId "24115118"]
+
+{ Black to play and win. } 27...Nxg2 $1 28.Kxg2 Bxh3+ 29.Kg1 Qg4+ 30.Bg3 Bxf1
+31.Kxf1 Qxd4 $19 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.139"]
+[White "Aseev,Vladimir"]
+[Black "Morozov,B"]
+[Result "1-0"]
+[BlackElo "1805"]
+[BlackFideId "4129695"]
+[Difficulty "1752"]
+[EventDate "2014.10.18"]
+[FEN "r1b2rk1/1pnn2b1/8/3p3p/3PppBq/1NN4P/PP1Q1PPB/R3R1K1 w - - 0 23"]
+[SetUp "1"]
+[Opening "King's Indian, 3.Nf3"]
+[WhiteElo "2094"]
+[WhiteFideId "24121371"]
+
+{ White to play and win. } 23.Nxd5 $1 Nxd5 24.Be6+ Kh8 25.Bxd5 $18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.23"]
+[Round "6.103"]
+[White "Ngnegevo,Filipp"]
+[Black "Gogin,Maksim"]
+[Result "0-1"]
+[BlackElo "2201"]
+[BlackFideId "24195871"]
+[Difficulty "1764"]
+[EventDate "2014.10.18"]
+[FEN "b1N4k/5ppp/4p3/8/6n1/P4PP1/4r2P/3R2K1 b - - 0 35"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Kan, Maroczy bind (Reti variation)"]
+[WhiteElo "1936"]
+[WhiteFideId "34112852"]
+
+{ Black to play and win. } 35...Rg2+ $1 36.Kxg2 Ne3+ 37.Kf2 Nxd1+ $19 0-1
+
+[Event "World Senior 65+ 2014"]
+[Site "Katerini GRE"]
+[Date "2014.10.27"]
+[Round "4.38"]
+[White "Belokopyt,B"]
+[Black "Zurel,M"]
+[Result "1-0"]
+[BlackElo "1725"]
+[BlackFideId "816710"]
+[Difficulty "1767"]
+[EventDate "2014.10.24"]
+[FEN "6k1/1q3ppp/3p2n1/Q1p5/5P2/P5P1/2r2B1P/4R1K1 w - - 0 35"]
+[SetUp "1"]
+[Opening "Philidor's defence"]
+[WhiteElo "1940"]
+[WhiteFideId "4152530"]
+
+{ White to play and win. } 35.Re8+ $1 Nf8 36.Rxf8+ $1 Kxf8 37.Qd8# 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.125"]
+[White "Filyanin,Daniil"]
+[Black "Rudenko,E"]
+[Result "1-0"]
+[BlackElo "2138"]
+[BlackFideId "14108356"]
+[Difficulty "1778"]
+[EventDate "2014.10.18"]
+[FEN "rq5r/4kppp/pnQp1b2/1p2p3/4P3/1PN3PP/P1P2PB1/R4RK1 w - - 5 18"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Najdorf, Zagreb (fianchetto) variation"]
+[WhiteElo "1947"]
+[WhiteFideId "24177300"]
+
+{ White to play and win. } 18.Qxb6 $1 Qxb6 19.Nd5+ Ke6 20.Nxb6 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.130"]
+[White "Reshetnikov,Ruslan"]
+[Black "Bezulenko,E"]
+[Result "1-0"]
+[BlackElo "1827"]
+[BlackFideId "24105996"]
+[Difficulty "1784"]
+[EventDate "2014.10.18"]
+[FEN "6k1/p1n4R/bp3pp1/8/2P2N2/Q2rq1P1/6P1/5K2 w - - 0 30"]
+[SetUp "1"]
+[Opening "Nimzo-Indian"]
+[Variation "4.e3 c5, 5.Ne2 (Rubinstein)"]
+[WhiteElo "2106"]
+[WhiteFideId "34102768"]
+
+{ White to play and win. } 30.Rh8+ $1 Kxh8 31.Qf8+ Kh7 32.Qf7+ Kh6 33.Qxg6#
+1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.128"]
+[White "Makarevich,J"]
+[Black "Leite,C"]
+[Result "1-0"]
+[BlackElo "2154"]
+[BlackFideId "1901222"]
+[BlackTitle "WIM"]
+[Difficulty "1796"]
+[EventDate "2014.10.18"]
+[FEN "2r2rk1/p3bppp/bp6/4Q3/7P/1P4P1/P4PB1/R1Bq1NK1 w - - 0 21"]
+[SetUp "1"]
+[Opening "Queen's Indian"]
+[Variation "Nimzovich variation (exaggerated fianchetto)"]
+[WhiteElo "1934"]
+[WhiteFideId "24115096"]
+
+{ White to play and win. } 21.Bb2 $1 Bf6 22.Qxf6 $1 gxf6 23.Rxd1 $18 1-0
+
+[Event "World Senior 65+ 2014"]
+[Site "Katerini GRE"]
+[Date "2014.10.24"]
+[Round "1.23"]
+[White "Rubinstein,Ma"]
+[Black "Gergel,V"]
+[Result "0-1"]
+[BlackElo "2202"]
+[BlackFideId "14100550"]
+[BlackTitle "FM"]
+[Difficulty "1797"]
+[EventDate "2014.10.24"]
+[FEN "4r1k1/1p2r3/p1p2np1/q1p2p2/2Pb1P2/1P1N1BP1/P1R3QP/3R3K b - - 22 35"]
+[SetUp "1"]
+[Opening "English"]
+[Variation "Anglo-Dutch defense"]
+[WhiteElo "1931"]
+[WhiteFideId "2807076"]
+
+{ Black to play and win. } 35...Re1+ $1 36.Nxe1 Rxe1+ 37.Qf1 Rxf1+ $19 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.155"]
+[White "Nikitinyh,B"]
+[Black "Zhemchuzhina,Elizaveta"]
+[Result "1-0"]
+[BlackElo "1810"]
+[BlackFideId "34106607"]
+[Difficulty "1805"]
+[EventDate "2014.10.18"]
+[FEN "6k1/5n1p/1p4p1/pP2R3/r2p3P/B2R2P1/2r2P2/6K1 w - - 1 41"]
+[SetUp "1"]
+[Opening "Sicilian defence"]
+[WhiteElo "2138"]
+[WhiteFideId "4198328"]
+
+{ White to play and win. } 41.Re8+ Kg7 42.Bf8+ Kf6 43.Rf3# 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.117"]
+[White "Egorov,Daniil"]
+[Black "Bebchuk,B"]
+[Result "1-0"]
+[BlackElo "2204"]
+[BlackFideId "24129640"]
+[Difficulty "1806"]
+[EventDate "2014.10.18"]
+[FEN "2b1kb1r/3r1p1p/p1N1pp2/1p6/5q2/5B2/PPP3PP/R2QR2K w k - 4 19"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Najdorf, Polugayevsky variation"]
+[WhiteElo "1974"]
+[WhiteFideId "24171956"]
+
+{ White to play and win. } 19.Rxe6+ $3 fxe6 20.Bh5+ Rf7 21.Qd8# 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.23"]
+[Round "6.64"]
+[White "Minasyan,A"]
+[Black "Bazeev,G"]
+[Result "0-1"]
+[BlackElo "2369"]
+[BlackFideId "24119350"]
+[Difficulty "1822"]
+[EventDate "2014.10.18"]
+[FEN "1kr5/q4p1Q/5p2/3BpP2/Pp1RP3/1P6/2r3PP/1K1R4 b - - 0 33"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Richter-Rauzer, Rauzer attack, 7...a6 defence, 8...Bd7"]
+[WhiteElo "2204"]
+[WhiteFideId "13303783"]
+
+{ Black to play and win. } 33...Qxd4 $1 34.Rxd4 Rc1+ 35.Ka2 R8c2# 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.20"]
+[White "Yemelin,V"]
+[Black "Gorozhanin,M"]
+[Result "1-0"]
+[BlackElo "2317"]
+[BlackFideId "4178262"]
+[BlackTitle "FM"]
+[Difficulty "1830"]
+[EventDate "2014.10.18"]
+[FEN "r7/pp1r2k1/2n1p2p/3pPn2/8/7Q/PP3P1P/R1B4K w - - 4 27"]
+[SetUp "1"]
+[Opening "French"]
+[Variation "Tarrasch, closed variation, main line"]
+[WhiteElo "2568"]
+[WhiteFideId "4113217"]
+[WhiteTitle "GM"]
+
+{ White to play and win. } 27.Bxh6+ $1 Nxh6 28.Qxe6 ( 28.Rg1+ $5 Kh7 29.Qxe6
+Rg7 30.Rxg7+ Kxg7 31.Qd7+ Nf7 32.e6 ) 28...Re7 29.Rg1+ $18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.161"]
+[White "Lyubokhiner,L"]
+[Black "Petrushev.,Nikita"]
+[Result "0-1"]
+[BlackElo "1974"]
+[BlackFideId "34117803"]
+[Difficulty "1837"]
+[EventDate "2014.10.18"]
+[FEN "1r4k1/5p1p/bq2pQp1/p1r5/P6P/1B1p1P2/KPP3P1/3RR3 w - - 2 26"]
+[SetUp "1"]
+[Opening "Sicilian defence"]
+[WhiteElo "1709"]
+[WhiteFideId "4183665"]
+
+{ White to play and win. } 26.Rxe6 $1 Qc7 27.Re7 ( 27.Rde1 $5 Rf8 28.Re8 $18
+) 27...Rf5 28.Qxf7+ $1 ( 28.Bxf7+ $5 Kf8 29.Re8+ Rxe8 30.Qh8+ Kxf7 31.Qxh7+
+Kf8 32.Qxc7 ) 28...Rxf7 29.Bxf7+ Kf8 30.Rxc7 $18 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.169"]
+[White "Voronenkov,S"]
+[Black "Gantsevich,Dmitry"]
+[Result "1-0"]
+[BlackElo "1698"]
+[BlackFideId "24162582"]
+[Difficulty "1839"]
+[EventDate "2014.10.18"]
+[FEN "r1q2rk1/4bp1p/1B1p4/4p1P1/p6P/1p6/PPbR1Q2/K1N2B1R b - - 1 25"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Najdorf, Byrne (English) attack"]
+[WhiteElo "1950"]
+[WhiteFideId "24129674"]
+
+{ Black to play and win. } 25...a3 26.Nxb3 Bxb3 27.axb3 Qc1+ 28.Ka2 axb2+
+1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.174"]
+[White "Shuvalov,Arvind"]
+[Black "Sapegin,Yaroslav"]
+[Result "1-0"]
+[BlackElo "1587"]
+[BlackFideId "44168322"]
+[Difficulty "1847"]
+[EventDate "2014.10.18"]
+[FEN "r4rk1/q2b1ppp/p2p4/1pbNp3/4PPn1/P2Q3R/1PP1B1PP/R3B2K w - - 2 19"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Kan, 5.Nc3"]
+[WhiteElo "1900"]
+[WhiteFideId "24199079"]
+
+{ White to play and win. } 19.f5 $1 Nf2+ 20.Bxf2 Bxf2 21.Ne7+ Kh8 22.Rxh7+ $1
+Kxh7 23.Qh3+ 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.133"]
+[White "Naumenko,O"]
+[Black "Tskhadadze,A"]
+[Result "1-0"]
+[BlackElo "1860"]
+[BlackFideId "4165098"]
+[Difficulty "1884"]
+[EventDate "2014.10.18"]
+[FEN "r1r3k1/pbqnbppp/4p3/3pN1P1/2pP1P2/2P1PQ2/P1BN3P/R4RK1 w - - 1 19"]
+[SetUp "1"]
+[Opening "Queen's bishop game"]
+[WhiteElo "2133"]
+[WhiteFideId "4180046"]
+
+{ White to play and win. } 19.Bxh7+ $1 Kxh7 20.Qh5+ Kg8 21.Qxf7+ Kh7 22.Rf3
+$1 ( 22.g6+ $5 Kh8 23.Qxe6 $18 ) 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.23"]
+[Round "6.68"]
+[White "Golubov,Saveliy"]
+[Black "Tarasov,Alexandr"]
+[Result "1-0"]
+[BlackElo "2191"]
+[BlackFideId "24128600"]
+[Difficulty "1890"]
+[EventDate "2014.10.18"]
+[FEN "5rk1/5rb1/1p2b1p1/pP1pP3/P2Bn3/1B3NP1/6K1/4RR2 w - - 2 32"]
+[SetUp "1"]
+[Opening "French"]
+[Variation "Steinitz variation"]
+[WhiteElo "2347"]
+[WhiteFideId "24176729"]
+
+{ White to play and win. } 32.Rxe4 $1 Rxf3 33.Rxf3 Rxf3 34.Bxd5 $1 Bxd5
+35.Kxf3 Bxe4+ 36.Kxe4 $18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.150"]
+[White "Sorokopudov,Vladimir M."]
+[Black "Krasnikov,M"]
+[Result "1-0"]
+[BlackElo "1828"]
+[BlackFideId "24113140"]
+[Difficulty "1892"]
+[EventDate "2014.10.18"]
+[FEN "r1b4k/1p1n3p/pq1p4/3Pb3/5p2/2NB4/PP1Q3P/2KR2R1 w - - 6 23"]
+[SetUp "1"]
+[Opening "King's Indian"]
+[Variation "Saemisch, orthodox, 7.d5 c6"]
+[WhiteElo "2091"]
+[WhiteFideId "24153052"]
+
+{ White to play and win. } 23.Qg2 $1 Qd8 24.Bxh7 $1 $18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.23"]
+[Round "6.128"]
+[White "Ivanov,Artem"]
+[Black "Petukhov,Vas"]
+[Result "1-0"]
+[BlackElo "2113"]
+[BlackFideId "4155602"]
+[Difficulty "1909"]
+[EventDate "2014.10.18"]
+[FEN "2r1r3/2B3p1/2kP1p2/2nnp2p/p6P/P1N3P1/1R3P2/4R1K1 w - - 5 38"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Nimzovich-Rossolimo attack (without ...d6)"]
+[WhiteElo "1913"]
+[WhiteFideId "34101990"]
+
+{ White to play and win. } 38.Nxd5 $1 Kxd5 39.Rb5 $1 Kc6 40.Rxc5+ $1 Kxc5
+41.d7 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.164"]
+[White "Tonkoshkur,Daniil"]
+[Black "Bezhenar,Georgy"]
+[Result "0-1"]
+[BlackElo "1969"]
+[BlackFideId "24137669"]
+[Difficulty "1915"]
+[EventDate "2014.10.18"]
+[FEN "5rk1/5p2/3P4/6q1/1pR5/6P1/PP3pQP/7K b - - 1 34"]
+[SetUp "1"]
+[Opening "Bogo-Indian defence, Nimzovich variation"]
+[WhiteElo "1721"]
+[WhiteFideId "4146310"]
+
+{ Black to play and win. } 34...Re8 $1 35.h4 ( 35.Qxf2 Qd5+ ) 35...Qf6 ( 
+35...Re1+ $1 36.Kh2 Qf5 37.Rf4 f1=N+ 38.Rxf1 Qxf1 $19 ) 36.Rf4 Re1+ ( 
+36...Qxf4 $4 37.gxf4+ Kf8 38.Qxf2 $18 ) 37.Kh2 f1=Q 38.Rxf6 Qxf6 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.23"]
+[Round "6.97"]
+[White "Baraeva,M"]
+[Black "Erzhanov,A"]
+[Result "0-1"]
+[BlackElo "2278"]
+[BlackFideId "4138821"]
+[BlackTitle "FM"]
+[Difficulty "1917"]
+[EventDate "2014.10.18"]
+[FEN "r4rk1/1Q3ppp/p3b3/8/1P4P1/P4P1q/5K1P/R4B1R b - - 0 23"]
+[SetUp "1"]
+[Opening "English"]
+[Variation "symmetrical, Geller variation"]
+[WhiteElo "2089"]
+[WhiteFideId "24142573"]
+[WhiteTitle "WIM"]
+
+{ Black to play and win. } 23...Qh4+ 24.Kg2 Bxg4 $1 25.fxg4 Qxg4+ 26.Kf2 Qd4+
+27.Kg2 Qxa1 $19 0-1
+
+[Event "World Senior 50+ 2014"]
+[Site "Katerini GRE"]
+[Date "2014.10.27"]
+[Round "4.6"]
+[White "Bruno,Fabi"]
+[Black "Nikolaidis,K"]
+[Result "1-0"]
+[BlackElo "2178"]
+[BlackFideId "4200578"]
+[BlackTitle "FM"]
+[Difficulty "1933"]
+[EventDate "2014.10.24"]
+[FEN "2rnr3/p5pk/1pb1p1qp/4Pp2/1BP2Q1R/5P1R/P5PP/5BK1 w - - 8 34"]
+[SetUp "1"]
+[Opening "Queen's pawn"]
+[Variation "Yusupov-Rubinstein system"]
+[WhiteElo "2422"]
+[WhiteFideId "801038"]
+[WhiteTitle "IM"]
+
+{ White to play and win. } 34.Bd2 $1 Rc7 35.Rg3 Qf7 36.Qxh6+ $1 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.171"]
+[White "Akhmetshin,Aydar"]
+[Black "Makarevich,J"]
+[Result "0-1"]
+[BlackElo "1934"]
+[BlackFideId "24115096"]
+[Difficulty "1934"]
+[EventDate "2014.10.18"]
+[FEN "r1r3k1/2qnbppp/3p4/4p3/1P2P1PP/pP3PN1/2PQ1B2/2KR3R b - - 0 26"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Taimanov (Bastrikov) variation"]
+[WhiteElo "1609"]
+[WhiteFideId "34137065"]
+
+{ Black to play and win. } 26...d5 $1 27.exd5 Bxb4 ( 27...a2 $5 28.Kb2 Bxb4 )
+28.Qd3 a2 0-1
+
+[Event "China zt 3.5 2014"]
+[Site "Zhongshan CHN"]
+[Date "2014.10.27"]
+[Round "2.20"]
+[White "Chen,Qi b"]
+[Black "Zhang Xiaopeng"]
+[Result "0-1"]
+[BlackElo "2228"]
+[BlackFideId "8604037"]
+[Difficulty "1950"]
+[EventDate "2014.10.26"]
+[FEN "4R3/6pk/1p3r2/1Pp2q1p/3r1n2/1Q5P/5PP1/2R2BK1 b - - 5 39"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Nimzovich-Rossolimo attack (without ...d6)"]
+[WhiteElo "1925"]
+[WhiteFideId "8614733"]
+
+{ Black to play and win. } 39...Nxh3+ $1 40.gxh3 ( 40.Qxh3 Qxf2+ 41.Kh1 Rh4
+42.Bd3+ Kh6 ( 42...g6 43.Rf1 Rxh3+ 44.gxh3 Qd4 45.Rxf6 Qxf6 $19 ) 43.Rg1
+Rxh3+ 44.gxh3 Qf3+ $19 ) 40...Qg6+ ( 40...Qg5+ $5 41.Kh2 Qxc1 $19 ) 41.Qg3
+Qxe8 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.52"]
+[White "Munguntuul,B"]
+[Black "Leontiev,Alek"]
+[Result "1-0"]
+[BlackElo "2281"]
+[BlackFideId "4122968"]
+[BlackTitle "IM"]
+[Difficulty "1959"]
+[EventDate "2014.10.18"]
+[FEN "3bk2r/1r3pp1/R1N3n1/7p/4p3/1pP4P/1P3PP1/R1B3K1 w k - 1 28"]
+[SetUp "1"]
+[Opening "Ruy Lopez"]
+[Variation "modern Steinitz defence, 5.O-O"]
+[WhiteElo "2433"]
+[WhiteFideId "4900758"]
+[WhiteTitle "IM"]
+
+{ White to play and win. } 28.Nxd8 Kxd8 29.Rxg6 $1 fxg6 30.Ra8+ Kd7 31.Rxh8
+1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.106"]
+[White "Denishev,M"]
+[Black "Kiseleva,A"]
+[Result "1-0"]
+[BlackElo "1922"]
+[BlackFideId "4164989"]
+[BlackTitle "WCM"]
+[Difficulty "1964"]
+[EventDate "2014.10.18"]
+[FEN "6k1/2R3pp/1p6/3b1r2/4p3/6P1/rP3PBP/3R2K1 w - - 0 22"]
+[SetUp "1"]
+[Opening "Catalan"]
+[Variation "closed, 5.Nf3"]
+[WhiteElo "2183"]
+[WhiteFideId "24131563"]
+
+{ White to play and win. } 22.Bh3 $1 Re5 23.Rxd5 $1 Rxd5 24.Be6+ 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.23"]
+[Round "6.66"]
+[White "Abdusattorova,Bakhora"]
+[Black "Gritsayeva,O"]
+[Result "1/2-1/2"]
+[BlackElo "2364"]
+[BlackFideId "14104652"]
+[BlackTitle "WFM"]
+[Difficulty "1971"]
+[EventDate "2014.10.18"]
+[FEN "6k1/1p6/p1p4p/3p1qr1/1P1Pp3/P3P1P1/2R1QPK1/8 b - - 1 39"]
+[SetUp "1"]
+[Opening "QGD"]
+[Variation "Charousek (Petrosian) variation"]
+[WhiteElo "2102"]
+[WhiteFideId "14204126"]
+[WhiteTitle "WFM"]
+
+{ Black to play and win. } 39...Rh5 $1 40.g4 Rg5 41.Kh3 Qh7 $3 $19 1/2-1/2
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.115"]
+[White "Gorlanov,V"]
+[Black "Zhuk,Valeriy"]
+[Result "0-1"]
+[BlackElo "2076"]
+[BlackFideId "24151254"]
+[Difficulty "1975"]
+[EventDate "2014.10.18"]
+[FEN "r1b2k1r/pp6/1np1pp2/3p4/2PP1PRp/2NBP1b1/PP1B2K1/R7 b - - 3 18"]
+[SetUp "1"]
+[Opening "QGD semi-Slav"]
+[Variation "Stoltz variation"]
+[WhiteElo "2235"]
+[WhiteFideId "24121223"]
+
+{ Black to play and win. } 18...e5 $1 19.Rg6 e4 20.Be2 Kf7 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.117"]
+[White "Kobzar,A"]
+[Black "Grachev,A"]
+[Result "1-0"]
+[BlackElo "2065"]
+[BlackFideId "4159926"]
+[Difficulty "1981"]
+[EventDate "2014.10.18"]
+[FEN "3qr1k1/1p1r1ppp/p4nb1/2bp1N2/4P3/1P3PPB/PB1Q3P/R2R3K w - - 1 22"]
+[SetUp "1"]
+[Opening "Queen's pawn game"]
+[WhiteElo "2176"]
+[WhiteFideId "14113660"]
+
+{ White to play and win. } 22.Nxg7 $1 Kxg7 23.Bxd7 Qxd7 24.Bxf6+ $1 Kxf6
+25.Qc3+ d4 26.Qxc5 $18 1-0
+
+[Event "Tashkent FIDE GP 2014"]
+[Site "Tashkent UZB"]
+[Date "2014.10.23"]
+[Round "3.6"]
+[White "Kasimdzhanov,R"]
+[Black "Jobava,Ba"]
+[Result "0-1"]
+[BlackElo "2717"]
+[BlackFideId "13601520"]
+[BlackTitle "GM"]
+[Difficulty "1986"]
+[EventDate "2014.10.21"]
+[FEN "3r3r/B1q2pk1/1pp1nbpp/3B4/8/P5NP/1PQ2PP1/3RR1K1 b - - 0 25"]
+[SetUp "1"]
+[Opening "French"]
+[Variation "Fort Knox variation"]
+[WhiteElo "2706"]
+[WhiteFideId "14200244"]
+[WhiteTitle "GM"]
+
+{ Black to play and win. } 25...Nd4 $1 26.Qa4 ( 26.Rxd4 Bxd4 27.Qxc6 Qxg3 $19
+) 26...Rxd5 27.Qa6 Qd7 $1 ( 27...Bd8 $5 ) 28.Rxd4 Bxd4 ( 28...Rxd4 $5 29.Bxb6
+Rd1 $19 ) 29.Bxb6 c5 $19 ( 29...Bxb2 $5 ) 0-1
+
+[Event "World Senior 65+ 2014"]
+[Site "Katerini GRE"]
+[Date "2014.10.26"]
+[Round "3.7"]
+[White "Balashov,Y"]
+[Black "Titz,Hei"]
+[Result "1-0"]
+[BlackElo "2158"]
+[BlackFideId "1601520"]
+[BlackTitle "FM"]
+[Difficulty "1989"]
+[EventDate "2014.10.24"]
+[FEN "2r3k1/6p1/1p6/2p3Kp/P2P4/8/3BQ1Pq/R1R5 b - - 1 31"]
+[SetUp "1"]
+[Opening "Queen's Indian"]
+[Variation "4.Nc3"]
+[WhiteElo "2429"]
+[WhiteFideId "4100263"]
+[WhiteTitle "GM"]
+
+{ Black to play and win. } 31...Qg3+ $1 32.Kxh5 ( 32.Kf5 Rf8+ 33.Ke4 Re8+
+34.Kd5 Rxe2 $19 ) 32...g6+ 33.Kh6 Qh4+ 34.Kxg6 Rc6+ 35.Kf5 Rf6+ 36.Ke5 Qxd4#
+1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.129"]
+[White "Kantyshev,N"]
+[Black "Kalinin,Niki"]
+[Result "0-1"]
+[BlackElo "2152"]
+[BlackFideId "24155390"]
+[Difficulty "1991"]
+[EventDate "2014.10.18"]
+[FEN "6k1/pp2q2p/2p1r1p1/8/3bPp2/1Q5P/PP1N2P1/5R1K w - - 0 28"]
+[SetUp "1"]
+[Opening "Ruy Lopez"]
+[Variation "classical (Cordel) defence"]
+[WhiteElo "1957"]
+[WhiteFideId "4186737"]
+
+{ White to play and win. } 28.Nf3 $1 Be3 29.Ng5 $1 $18 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.38"]
+[White "Isakov,An"]
+[Black "Usmanov,V"]
+[Result "1-0"]
+[BlackElo "2427"]
+[BlackFideId "4135741"]
+[BlackTitle "IM"]
+[Difficulty "1995"]
+[EventDate "2014.10.18"]
+[FEN "1rr3k1/4qp1p/1nn3p1/1p6/1b1pPP2/1Q1P1N1P/3B2B1/2R2RK1 w - - 0 31"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[WhiteElo "2258"]
+[WhiteFideId "4151003"]
+
+{ White to play and win. } 31.Rxc6 $1 Rxc6 32.Bxb4 $18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.102"]
+[White "Rivonenko,Vladislav"]
+[Black "Baraeva,I"]
+[Result "1-0"]
+[BlackElo "2197"]
+[BlackFideId "24142565"]
+[BlackTitle "WIM"]
+[Difficulty "1996"]
+[EventDate "2014.10.18"]
+[FEN "4r1k1/pp2q1p1/5b1p/nP1pNB1Q/5P2/P3P3/5K2/2R5 w - - 5 33"]
+[SetUp "1"]
+[Opening "French"]
+[Variation "advance, Euwe variation"]
+[WhiteElo "2022"]
+[WhiteFideId "24157660"]
+
+{ White to play and win. } 33.Rc7 $1 Qd8 34.Qf7+ Kh8 35.Qg6 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.134"]
+[White "Glazov,A"]
+[Black "Baraeva,M"]
+[Result "0-1"]
+[BlackElo "2089"]
+[BlackFideId "24142573"]
+[BlackTitle "WIM"]
+[Difficulty "2008"]
+[EventDate "2014.10.18"]
+[FEN "3r4/pp3kp1/2p1p3/4P1Q1/2P2p2/1P3PnK/P1q4P/2B3R1 b - - 9 31"]
+[SetUp "1"]
+[Opening "English"]
+[Variation "Caro-Kann defensive system"]
+[WhiteElo "1887"]
+[WhiteFideId "4192281"]
+
+{ Black to play and win. } 31...Rh8+ 32.Kg4 Qf5+ $1 33.Qxf5+ exf5+ 34.Kxf4
+Ne2+ 35.Kxf5 Nxg1 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.152"]
+[White "Leite,C"]
+[Black "Bezulenko,E"]
+[Result "1-0"]
+[BlackElo "1827"]
+[BlackFideId "24105996"]
+[Difficulty "2008"]
+[EventDate "2014.10.18"]
+[FEN "2r2r2/3qbpk1/1p2p3/pN1pP1p1/4n1Q1/2P4R/PP3PP1/R1B3K1 w - - 4 27"]
+[SetUp "1"]
+[Opening "French"]
+[Variation "Tarrasch, closed variation"]
+[WhiteElo "2154"]
+[WhiteFideId "1901222"]
+[WhiteTitle "WIM"]
+
+{ White to play and win. } 27.Nd6 $1 Nxd6 28.Bxg5 f5 29.Bf6+ ( 29.Bh6+ $5 )
+1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.86"]
+[White "Sadovsky,Artem"]
+[Black "Galaktionov,Artem"]
+[Result "1-0"]
+[BlackElo "2131"]
+[BlackFideId "24175471"]
+[Difficulty "2024"]
+[EventDate "2014.10.18"]
+[FEN "3r2k1/1p3b1p/3q4/5R2/1nP1PQP1/3p3P/8/R6K w - - 8 37"]
+[SetUp "1"]
+[Opening "Benko's opening"]
+[WhiteElo "2364"]
+[WhiteFideId "4155840"]
+
+{ White to play and win. } 37.Ra8 $1 Qxf4 38.Rxd8+ Kg7 39.Rxf4 $18 1-0
+
+[Event "China zt 3.5 2014"]
+[Site "Zhongshan CHN"]
+[Date "2014.10.26"]
+[Round "1.14"]
+[White "Huang,Zhi"]
+[Black "Wang,Yiye"]
+[Result "0-1"]
+[BlackElo "2422"]
+[BlackFideId "8606021"]
+[BlackTitle "IM"]
+[Difficulty "2031"]
+[EventDate "2014.10.26"]
+[FEN "1k4r1/pb3p2/1p2p3/P2qP3/5P2/2RP4/2Q2BnP/5KR1 b - - 1 34"]
+[SetUp "1"]
+[Opening "French"]
+[Variation "Winawer, advance, poisoned pawn, Konstantinopolsky variation"]
+[WhiteElo "2107"]
+[WhiteFideId "8608920"]
+
+{ Black to play and win. } 34...Ne3+ $1 35.Bxe3 Qf3+ 36.Qf2 Rxg1+ 37.Kxg1
+Qh1# 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.145"]
+[White "Sindarov,Islombek"]
+[Black "Lantini,M"]
+[Result "0-1"]
+[BlackElo "2035"]
+[BlackFideId "801054"]
+[Difficulty "2055"]
+[EventDate "2014.10.18"]
+[FEN "2r2rk1/1bqnbppp/p3pn2/1p1p4/3NPB2/P1NB1PQ1/1PP3PP/4RRK1 b - - 1 15"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Kan, 5.Nc3"]
+[WhiteElo "1527"]
+[WhiteFideId "14205475"]
+
+{ Black to play and win. } 15...Qb6 $1 16.Be3 Bc5 ( 16...e5 $4 17.Nf5 )
+17.Qf2 e5 18.Nf5 d4 $19 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.75"]
+[White "Timerkhanov,Alexander"]
+[Black "Kozhabekov,A"]
+[Result "1-0"]
+[BlackElo "2107"]
+[BlackFideId "13702858"]
+[Difficulty "2065"]
+[EventDate "2014.10.18"]
+[FEN "r1b1qrk1/p3b1np/2p3pB/1p1pN3/3P2n1/P1NBP3/1PQ2PP1/2KR3R w - - 0 17"]
+[SetUp "1"]
+[Opening "QGD"]
+[Variation "4.Nf3"]
+[WhiteElo "2324"]
+[WhiteFideId "24177938"]
+[WhiteTitle "FM"]
+
+{ White to play and win. } 17.Bxg7 Kxg7 18.Rxh7+ $1 Kxh7 19.Bxg6+ Kg7 20.Bxe8
+$18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.24"]
+[Round "7.115"]
+[White "Gorlanov,V"]
+[Black "Zhuk,Valeriy"]
+[Result "0-1"]
+[BlackElo "2076"]
+[BlackFideId "24151254"]
+[Difficulty "2072"]
+[EventDate "2014.10.18"]
+[FEN "4r2r/pp1b2k1/2p2R2/5P2/1BnPN2p/4PKb1/PP6/7R b - - 0 26"]
+[SetUp "1"]
+[Opening "QGD semi-Slav"]
+[Variation "Stoltz variation"]
+[WhiteElo "2235"]
+[WhiteFideId "24121223"]
+
+{ Black to play and win. } 26...Rxe4 $1 27.Rg6+ Kf7 28.Kxe4 Re8+ 29.Kf3 Rxe3+
+0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.119"]
+[White "Bebchuk,B"]
+[Black "Smiyan,Vladimir"]
+[Result "1-0"]
+[BlackElo "1994"]
+[BlackFideId "14129248"]
+[Difficulty "2084"]
+[EventDate "2014.10.18"]
+[FEN "2r3k1/5pp1/r1pBp1p1/3nP3/P1R5/6RP/P1Q2PPK/4q3 w - - 9 40"]
+[SetUp "1"]
+[Opening "QGD Slav"]
+[Variation "4.Nc3"]
+[WhiteElo "2204"]
+[WhiteFideId "24129640"]
+
+{ White to play and win. } 40.Rxg6 $1 fxg6 41.Qxg6 Nc7 42.Bxc7 Rxc7 43.Qe8+
+Kh7 44.Rh4# 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.23"]
+[Round "6.101"]
+[White "Selivanov,Ivan"]
+[Black "Gorlanov,V"]
+[Result "1-0"]
+[BlackElo "2235"]
+[BlackFideId "24121223"]
+[Difficulty "2095"]
+[EventDate "2014.10.18"]
+[FEN "2b1k2r/5p2/p2Rp1pn/2q4p/Pp2PQ2/5P1N/BPP3P1/7K w k - 1 29"]
+[SetUp "1"]
+[Opening "Robatsch (modern) defence"]
+[WhiteElo "2000"]
+[WhiteFideId "24199060"]
+
+{ White to play and win. } 29.Bd5 $1 Qxc2 30.Rc6 Qd1+ 31.Kh2 O-O 32.Qxh6 exd5
+33.Ng5 $18 ( 33.Rxg6+ $5 fxg6 34.Qxg6+ Kh8 35.Ng5 $18 ) 1-0
+
+[Event "World Senior 50+ 2014"]
+[Site "Katerini GRE"]
+[Date "2014.10.24"]
+[Round "1.6"]
+[White "Movsziszian,K"]
+[Black "Ismail,Ah"]
+[Result "1-0"]
+[BlackElo "2075"]
+[BlackFideId "5700655"]
+[Difficulty "2101"]
+[EventDate "2014.10.24"]
+[FEN "4r1k1/2q2p1n/3Rrn2/p3pN1p/Pp2P1p1/3Q2PP/1BP2P2/3R2K1 w - - 0 40"]
+[SetUp "1"]
+[Opening "Benko's opening"]
+[WhiteElo "2487"]
+[WhiteFideId "13301152"]
+[WhiteTitle "GM"]
+
+{ White to play and win. } 40.Qe3 $1 Rxd6 41.Qh6 Rxd1+ 42.Kh2 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.57"]
+[White "Grigorjev,Iljya"]
+[Black "Delemarre,J"]
+[Result "1-0"]
+[BlackElo "2399"]
+[BlackFideId "1003704"]
+[BlackTitle "IM"]
+[Difficulty "2102"]
+[EventDate "2014.10.18"]
+[FEN "2R3rk/pp6/3pQ3/1P1P3q/4Pp1p/2R3r1/P5P1/6K1 w - - 5 39"]
+[SetUp "1"]
+[Opening "Pirc"]
+[Variation "classical (two knights) system"]
+[WhiteElo "2203"]
+[WhiteFideId "24159565"]
+
+{ White to play and win. } 39.Qf6+ Rg7 40.R3c7 $1 Qg5 41.Rxg7 Qxf6 ( 
+41...Qxg7 42.Qxh4+ Qh7 43.Qxh7+ Kxh7 44.Rxg8 Kxg8 45.Kf2 $18 ) 42.Rcxg8#
+1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.22"]
+[White "Ganguly,S"]
+[Black "Guseva,Marina"]
+[Result "1/2-1/2"]
+[BlackElo "2364"]
+[BlackFideId "4149351"]
+[BlackTitle "IM"]
+[Difficulty "2108"]
+[EventDate "2014.10.18"]
+[FEN "r2qk2r/pb1n1p2/1p2pN2/4P3/QbP3P1/3B4/P4PpB/R4RK1 b kq - 1 21"]
+[SetUp "1"]
+[Opening "QGD semi-Slav"]
+[Variation "Stoltz variation"]
+[WhiteElo "2613"]
+[WhiteFideId "5002150"]
+[WhiteTitle "GM"]
+
+{ Black to play and win. } 21...Qxf6 $1 22.exf6 Bd6 $3 23.f3 gxf1=R+ 24.Bxf1
+Bxh2+ $19 1/2-1/2
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.19"]
+[White "Chashchev,S"]
+[Black "Kokarev,Dm"]
+[Result "0-1"]
+[BlackElo "2626"]
+[BlackFideId "4132181"]
+[BlackTitle "GM"]
+[Difficulty "2122"]
+[EventDate "2014.10.18"]
+[FEN "2r1r1k1/pp1b1pbp/2N2np1/3p4/5PP1/1PB4P/P1PN2B1/R2K3R b - - 0 18"]
+[SetUp "1"]
+[Opening "Reti opening"]
+[WhiteElo "2390"]
+[WhiteFideId "4134516"]
+[WhiteTitle "FM"]
+
+{ Black to play and win. } 18...Nxg4 $1 19.Bxg7 Ne3+ 20.Ke2 Kxg7 $19 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.44"]
+[White "Grigorjev,Iljya"]
+[Black "Pasiev,R"]
+[Result "1-0"]
+[BlackElo "2393"]
+[BlackFideId "24122475"]
+[BlackTitle "IM"]
+[Difficulty "2130"]
+[EventDate "2014.10.18"]
+[FEN "2kr2r1/1q3p1p/p7/1p2Bpp1/4bP2/2P5/PP3QPP/4RRK1 w - - 3 22"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Kan, 5.Nc3"]
+[WhiteElo "2203"]
+[WhiteFideId "24159565"]
+
+{ White to play and win. } 22.Rxe4 $1 fxe4 23.Qc5+ Kd7 24.Bf6 $1 Rb8 25.Rd1+
+Ke8 26.Qe5+ ( 26.Qd6 $5 $18 ) 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.95"]
+[White "Baraeva,M"]
+[Black "Palchun,G"]
+[Result "0-1"]
+[BlackElo "2284"]
+[BlackFideId "24147338"]
+[Difficulty "2137"]
+[EventDate "2014.10.18"]
+[FEN "r4rk1/pp3ppp/1q6/4P3/5P2/2NnBQPb/PP1K3P/R6R b - - 0 21"]
+[SetUp "1"]
+[Opening "Nimzo-Indian"]
+[Variation "classical variation"]
+[WhiteElo "2089"]
+[WhiteFideId "24142573"]
+[WhiteTitle "WIM"]
+
+{ Black to play and win. } 21...Qxb2+ $1 22.Kxd3 Bf5+ ( 22...Rfd8+ $5 23.Bd4
+Rxd4+ 24.Kxd4 Rd8+ 25.Kc4 Rc8+ $19 ) 23.Kc4 Rac8+ ( 23...Rfc8+ $5 ) 24.Bc5
+Rxc5+ $1 25.Kxc5 Qb6+ ( 25...Rc8+ $5 ) 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.169"]
+[White "Bajaramov,E"]
+[Black "Beltyukov,Denis"]
+[Result "0-1"]
+[BlackElo "1781"]
+[BlackFideId "24139068"]
+[Difficulty "2150"]
+[EventDate "2014.10.18"]
+[FEN "2k5/p2b1rp1/P2qpp1r/Qp5p/1RpPp3/2P5/2P1BPPP/1R4K1 w - - 6 31"]
+[SetUp "1"]
+[Opening "French"]
+[Variation "Winawer, advance, positional main line"]
+[WhiteElo "1950"]
+[WhiteFideId "24142514"]
+
+{ White to play and win. } 31.Bxc4 $1 bxc4 32.Rb7 $3 ( 32.Rb8+ $1 Qxb8
+33.Rxb8+ Kxb8 34.Qb4+ Kc7 35.Qb7+ Kd6 36.Qxa7 $18 ) 32...Re7 33.Rxa7 Bc6
+34.Rxe7 Qxe7 35.a7 Qc7 36.a8=Q+ Bxa8 37.Qxa8+ Kd7 38.Rb7 $18 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.131"]
+[White "Talyspaeva,Adel"]
+[Black "Tokhirjonova,Gulrukhbegim"]
+[Result "0-1"]
+[BlackElo "2160"]
+[BlackFideId "14203626"]
+[BlackTitle "WFM"]
+[Difficulty "2160"]
+[EventDate "2014.10.18"]
+[FEN "rr6/2k3pp/5p2/1B1Ppb2/Pp6/2p3P1/1R3P1P/2R2K2 b - - 1 33"]
+[SetUp "1"]
+[Opening "QGD Slav"]
+[Variation "5.e3 (Alekhine variation)"]
+[WhiteFideId "13717227"]
+
+{ Black to play and win. } 33...Rxb5 $1 34.axb5 Ra1 $3 35.Rxa1 cxb2 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.47"]
+[White "Palchun,G"]
+[Black "Gabrielian,A"]
+[Result "0-1"]
+[BlackElo "2557"]
+[BlackFideId "4131002"]
+[BlackTitle "GM"]
+[Difficulty "2178"]
+[EventDate "2014.10.18"]
+[FEN "8/6kp/3p1pp1/1Bpn4/4QP1P/1RP5/r5PK/q7 b - - 1 33"]
+[SetUp "1"]
+[Opening "King's Indian"]
+[Variation "London system"]
+[WhiteElo "2284"]
+[WhiteFideId "24147338"]
+
+{ Black to play and win. } 33...Qc1 $3 34.Qxd5 Qxf4+ 35.Kh3 g5 $1 36.hxg5
+fxg5 37.Qc4 g4+ 38.Kh4 Qh2+ ( 38...Qf6+ $5 39.Kg3 Qf2+ 40.Kxg4 Qxg2+ $19 )
+39.Kg5 h6+ 40.Kf5 Qe5+ 41.Kxg4 Rxg2+ 0-1
+
+[Event "World Senior 65+ 2014"]
+[Site "Katerini GRE"]
+[Date "2014.10.24"]
+[Round "1.40"]
+[White "El Gheiadi,I"]
+[Black "Susanto,Budhi"]
+[Result "1-0"]
+[BlackElo "1724"]
+[BlackFideId "7104979"]
+[Difficulty "2179"]
+[EventDate "2014.10.24"]
+[FEN "3r1k2/p5b1/2p2p2/5Qp1/2n1Pp2/1q3P1R/1N3B2/1K4R1 w - - 2 33"]
+[SetUp "1"]
+[Opening "King's pawn opening"]
+[WhiteElo "2085"]
+[WhiteFideId "9200037"]
+
+{ White to play and win. } 33.Qc5+ $1 Nd6 34.Rd1 f5 35.Bd4 $18 ( 35.e5 $5 )
+1-0
+
+[Event "American Continental 2014"]
+[Site "Praia da Pipa BRA"]
+[Date "2014.10.20"]
+[Round "4.18"]
+[White "Molina,Rob"]
+[Black "Jodorcovsky,P"]
+[Result "0-1"]
+[BlackElo "2170"]
+[BlackFideId "3700305"]
+[BlackTitle "CM"]
+[Difficulty "2184"]
+[EventDate "2014.10.18"]
+[FEN "2r3k1/5pp1/p4r1p/1p3q2/3Q3P/P1N2bP1/1P3P1K/2R1R3 b - - 7 32"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Kan, Maroczy bind (Reti variation)"]
+[WhiteElo "2425"]
+[WhiteFideId "2109450"]
+[WhiteTitle "IM"]
+
+{ Black to play and win. } 32...Rc4 $1 33.Qd8+ Kh7 34.Re3 Rxh4+ $1 35.gxh4
+Rg6 $19 ( 35...Qg4 $5 36.Qd3+ Rg6 37.Qxg6+ fxg6 38.Rxf3 Qxh4+ 39.Kg2 Qg5+ )
+0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.26"]
+[Round "9.3"]
+[White "Ponkratov,P"]
+[Black "Rodshtein,M"]
+[Result "1/2-1/2"]
+[BlackElo "2678"]
+[BlackFideId "2806851"]
+[BlackTitle "GM"]
+[Difficulty "2200"]
+[EventDate "2014.10.18"]
+[FEN "4r1k1/pr3pp1/2pq3p/6nR/1P1nP1QP/3N4/1P3NP1/5RK1 b - - 0 36"]
+[SetUp "1"]
+[Opening "QGD"]
+[Variation "3.Nc3"]
+[WhiteElo "2617"]
+[WhiteFideId "4157800"]
+[WhiteTitle "GM"]
+
+{ Black to play and win. } 36...f5 $1 37.exf5 Ne2+ 38.Kh1 Ne4 $1 ( 38...Re4
+$5 39.Nxe4 Nxe4 $19 ) 39.Nxe4 Rxe4 40.Qf3 Ng3+ 41.Kg1 Rd4 $1 $19 1/2-1/2
+
+[Event "China zt 3.5 2014"]
+[Site "Zhongshan CHN"]
+[Date "2014.10.27"]
+[Round "2.8"]
+[White "Wu Xibin"]
+[Black "Lin Chen"]
+[Result "1-0"]
+[BlackElo "2463"]
+[BlackFideId "8602298"]
+[BlackTitle "IM"]
+[Difficulty "2209"]
+[EventDate "2014.10.26"]
+[FEN "3r3k/5pbp/2BPr1p1/2pQ4/1pPp1P2/1P4P1/P4K1P/8 w - - 4 33"]
+[SetUp "1"]
+[Opening "English opening"]
+[WhiteElo "2278"]
+[WhiteFideId "8600309"]
+[WhiteTitle "IM"]
+
+{ White to play and win. } 33.Bd7 $1 Re3 ( 33...Rxd7 $2 34.Qa8+ $18 ) 34.Qxc5
+Bf6 35.Bb5 ( 35.Bc6 $5 ) 35...Re6 36.d7 $18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.89"]
+[White "Bublei,P"]
+[Black "Bratus,P"]
+[Result "1-0"]
+[BlackElo "2106"]
+[BlackFideId "4168682"]
+[Difficulty "2222"]
+[EventDate "2014.10.18"]
+[FEN "3rbq1k/p4pbp/1p1N3p/3B4/1P3Q2/6P1/P4P1P/4R1K1 w - - 1 29"]
+[SetUp "1"]
+[Opening "Queen's Indian"]
+[Variation "old main line, 6.O-O"]
+[WhiteElo "2339"]
+[WhiteFideId "24112593"]
+[WhiteTitle "FM"]
+
+{ White to play and win. } 29.Rxe8 $1 Rxe8 30.Nxf7+ Kg8 31.Nxh6+ Kh8 32.Nf7+
+Kg8 33.Qh4 $18 ( 33.Qf5 $5 ) 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.160"]
+[White "Belov,Nikita"]
+[Black "Gantsevich,Aleksey A."]
+[Result "1-0"]
+[BlackElo "1766"]
+[BlackFideId "24195863"]
+[Difficulty "2226"]
+[EventDate "2014.10.18"]
+[FEN "1r6/3q1pk1/1p1p2p1/pPnP4/5NpP/6P1/P2Q1P2/4R1K1 w - - 2 26"]
+[SetUp "1"]
+[Opening "English, 1...Nf6 (Anglo-Indian defense)"]
+[WhiteElo "2106"]
+[WhiteFideId "24167177"]
+
+{ White to play and win. } 26.Nh5+ $1 gxh5 27.Qg5+ Kf8 28.Qf6 $1 Kg8 29.Re7
+1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.157"]
+[White "Beltyukov,Denis"]
+[Black "Gutkind,Kedem"]
+[Result "1-0"]
+[BlackElo "1993"]
+[BlackFideId "1046519"]
+[Difficulty "2226"]
+[EventDate "2014.10.18"]
+[FEN "r1b2r1k/p1p5/8/1N1Pb2p/2B2p1q/3p1PpP/P2Q2P1/2R1R2K b - - 1 28"]
+[SetUp "1"]
+[Opening "King's Indian"]
+[Variation "orthodox, Aronin-Taimanov, 9.Ne1"]
+[WhiteElo "1781"]
+[WhiteFideId "24139068"]
+
+{ Black to play and win. } 28...Bxh3 $1 29.gxh3 Qxh3+ 30.Kg1 g2 $1 ( 
+30...Rg8 $5 31.Qg2 Qxg2+ 32.Kxg2 d2 $19 ) 31.Rxe5 Rg8 $19 ( 31...Qh1+ $5 $19
+) 1-0
+
+[Event "World Senior 65+ 2014"]
+[Site "Katerini GRE"]
+[Date "2014.10.26"]
+[Round "3.8"]
+[White "Agzamov,Va"]
+[Black "Rooze,J"]
+[Result "1-0"]
+[BlackElo "2341"]
+[BlackFideId "200050"]
+[BlackTitle "IM"]
+[Difficulty "2231"]
+[EventDate "2014.10.24"]
+[FEN "1r3n1k/1q5B/p3p2Q/4r1b1/p2p2P1/7R/1PP1R2P/4B1K1 w - - 1 32"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Kan, 5.Nc3"]
+[WhiteElo "2191"]
+[WhiteFideId "14200449"]
+
+{ White to play and win. } 32.Qxf8+ $1 Rxf8 33.Rxe5 $1 ( 33.Be4+ $4 Kg8
+34.Bxb7 Rxe2 $19 ) 33...Qg7 34.Bf5+ Bh6 35.Rxe6 $18 1-0
+
+[Event "SPICE Cup Open 2014"]
+[Site "Saint Louis USA"]
+[Date "2014.10.25"]
+[Round "8.3"]
+[White "Robson,R"]
+[Black "Le Quang Liem"]
+[Result "1-0"]
+[BlackElo "2706"]
+[BlackFideId "12401137"]
+[BlackTitle "GM"]
+[Difficulty "2246"]
+[EventDate "2014.10.21"]
+[FEN "1r1k4/2Rn3p/3npP2/pN6/Np1K1Pp1/6P1/PP5P/8 w - - 1 32"]
+[SetUp "1"]
+[Opening "French"]
+[Variation "Steinitz, Boleslavsky variation"]
+[WhiteElo "2628"]
+[WhiteFideId "2023970"]
+[WhiteTitle "GM"]
+
+{ White to play and win. } 32.Rxd7+ $3 Kxd7 33.Nc5+ Kc6 34.Na7+ Kb6 35.Nd7+
+$1 Kxa7 36.Nxb8 Kxb8 37.Ke5 Kc7 38.Kxe6 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.109"]
+[White "Fedoseeva,V"]
+[Black "Abdusattorova,Bakhora"]
+[Result "0-1"]
+[BlackElo "2102"]
+[BlackFideId "14204126"]
+[BlackTitle "WFM"]
+[Difficulty "2247"]
+[EventDate "2014.10.18"]
+[FEN "r3r1k1/pp3ppp/2pb2b1/8/2B3Pq/2PPPQ1P/PP6/RN3RK1 b - - 2 17"]
+[SetUp "1"]
+[Opening "Giuoco Piano"]
+[WhiteElo "1946"]
+[WhiteFideId "4169875"]
+
+{ Black to play and win. } 17...Bc5 $1 18.d4 Be4 $1 19.Qf4 Qxh3 20.Kf2 Bd6 $1
+( 20...Qg2+ $5 21.Ke1 Bd6 ) 21.Qxd6 Qg2+ 22.Ke1 Bd3 $1 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.124"]
+[White "Sheynin,I"]
+[Black "Mamatov,Melis"]
+[Result "1/2-1/2"]
+[BlackElo "2191"]
+[BlackFideId "13800027"]
+[Difficulty "2290"]
+[EventDate "2014.10.18"]
+[FEN "5b2/Rbr2pk1/3p1p1p/4pP2/3qP3/2rBN2P/2P1Q1P1/R6K w - - 5 37"]
+[SetUp "1"]
+[Opening "Sicilian"]
+[Variation "Katalimov variation"]
+[WhiteElo "2030"]
+[WhiteFideId "4186230"]
+
+{ White to play and win. } 37.Rxb7 $1 Rxb7 38.Ra8 $1 ( 38.Qg4+ $2 Kh7 39.Ra8
+Qxe3 $1 ) 38...h5 39.Qf3 ( 39.Qf2 $5 ) 39...h4 40.Qg4+ $18 1/2-1/2
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.26"]
+[White "Alekseenko,K"]
+[Black "Gogolev,A"]
+[Result "1-0"]
+[BlackElo "2253"]
+[BlackFideId "4116615"]
+[Difficulty "2297"]
+[EventDate "2014.10.18"]
+[FEN "r4rk1/pp3p1p/2p2p1Q/4pq2/B4n2/2PP1R2/P1P3PP/R5K1 w - - 0 19"]
+[SetUp "1"]
+[Opening "Four knights"]
+[Variation "symmetrical, Pillsbury variation"]
+[WhiteElo "2483"]
+[WhiteFideId "4135539"]
+[WhiteTitle "FM"]
+
+{ White to play and win. } 19.Rg3+ $1 Ng6 20.Rf1 Qe6 21.Rh3 1-0
+
+[Event "World Senior 50+ 2014"]
+[Site "Katerini GRE"]
+[Date "2014.10.26"]
+[Round "3.10"]
+[White "Gambäck,B"]
+[Black "Chapman,T"]
+[Result "1/2-1/2"]
+[BlackElo "2304"]
+[BlackFideId "413399"]
+[BlackTitle "FM"]
+[Difficulty "2318"]
+[EventDate "2014.10.24"]
+[FEN "3r2k1/1b3p2/p2pn1pQ/1pq5/2p3P1/P1P4N/1P3P1P/1B1R2K1 w - - 0 29"]
+[SetUp "1"]
+[Opening "Philidor"]
+[Variation "Improved Hanham variation"]
+[WhiteElo "2109"]
+[WhiteFideId "1703161"]
+
+{ White to play and win. } 29.Bxg6 $1 fxg6 30.Qxg6+ Ng7 31.Ng5 Qe5 32.h4 $1
+Bc6 33.h5 ( 33.Qf7+ $5 Kh8 34.Qc7 $18 ) 33...Be8 34.Qh7+ Kf8 35.Qh6 $1 $18
+1/2-1/2
+
+[Event "SPICE Cup Open 2014"]
+[Site "Saint Louis USA"]
+[Date "2014.10.22"]
+[Round "2.2"]
+[White "Robson,R"]
+[Black "Recuero Guerra,D"]
+[Result "1-0"]
+[BlackElo "2424"]
+[BlackFideId "2255766"]
+[BlackTitle "IM"]
+[Difficulty "2330"]
+[EventDate "2014.10.21"]
+[FEN "rn3rnk/pb3p2/4p2p/2p1P2P/3p3Q/2PB1q2/2P2P2/R1B1K1R1 w Q - 2 24"]
+[SetUp "1"]
+[Opening "French"]
+[Variation "Winawer, advance, Smyslov variation"]
+[WhiteElo "2628"]
+[WhiteFideId "2023970"]
+[WhiteTitle "GM"]
+
+{ White to play and win. } 24.Bxh6 $1 Nxh6 25.Qg5 Nf5 26.Qf6+ Kh7 27.Qg7#
+1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.16"]
+[White "Bazeev,G"]
+[Black "Gabrielian,A"]
+[Result "1-0"]
+[BlackElo "2557"]
+[BlackFideId "4131002"]
+[BlackTitle "GM"]
+[Difficulty "2343"]
+[EventDate "2014.10.18"]
+[FEN "2q1b1k1/2n1p2p/4P1pQ/p1p2P2/2p3P1/3r1BNP/8/1R5K w - - 2 39"]
+[SetUp "1"]
+[Opening "Gruenfeld"]
+[Variation "Stockholm variation"]
+[WhiteElo "2369"]
+[WhiteFideId "24119350"]
+
+{ White to play and win. } 39.Nh5 $1 gxh5 40.gxh5 Nxe6 41.Rg1+ ( 41.fxe6 $5
+Rxf3 42.Rg1+ Bg6 43.hxg6 $18 ) 41...Bg6 42.hxg6 ( 42.fxg6 $5 ) 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.20"]
+[Round "3.37"]
+[White "Musaev,Ra"]
+[Black "Savchenko,B"]
+[Result "1/2-1/2"]
+[BlackElo "2608"]
+[BlackFideId "4147332"]
+[BlackTitle "GM"]
+[Difficulty "2347"]
+[EventDate "2014.10.18"]
+[FEN "r4r2/p2nqp1k/1p2p2p/3pP2P/b2N4/P1P1BRQ1/2PK1P2/1R6 w - - 0 25"]
+[SetUp "1"]
+[Opening "French"]
+[Variation "Winawer, advance, positional main line"]
+[WhiteElo "2316"]
+[WhiteFideId "24146870"]
+[WhiteTitle "FM"]
+
+{ White to play and win. } 25.Rb4 $1 Nc5 26.Nc6 $3 ( 26.Nb3 $5 Ne4+ 27.Rxe4
+dxe4 28.Rf6 Rfd8+ 29.Nd4 $18 ) ( 26.Rf6 $4 Ne4+ $19 ) 26...Bxc6 27.Rf6 Qxf6
+28.exf6 Rg8 29.Qf4 Rg5 30.Qc7 $1 Bd7 31.Bxc5 bxc5 32.Qxd7 cxb4 33.Qxf7+ Kh8
+34.cxb4 $18 1/2-1/2
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.94"]
+[White "Mamyrbay,Assad"]
+[Black "Molchanova,T"]
+[Result "0-1"]
+[BlackElo "2265"]
+[BlackFideId "4132203"]
+[BlackTitle "WGM"]
+[Difficulty "2371"]
+[EventDate "2014.10.18"]
+[FEN "6r1/1q6/k1n1p1pB/p2pPp2/R1pP1N1Q/2K5/2P2PP1/8 b - - 2 27"]
+[SetUp "1"]
+[Opening "French"]
+[Variation "Winawer, Petrosian variation"]
+[WhiteElo "2063"]
+[WhiteFideId "13708880"]
+
+{ Black to play and win. } 27...Qb1 $1 28.Nxe6 Kb5 $3 29.Kd2 Kxa4 $19 0-1
+
+[Event "China zt 3.5 2014"]
+[Site "Zhongshan CHN"]
+[Date "2014.10.26"]
+[Round "1.6"]
+[White "Zhang,Ziji"]
+[Black "Xiu Deshun"]
+[Result "0-1"]
+[BlackElo "2553"]
+[BlackFideId "8603693"]
+[BlackTitle "GM"]
+[Difficulty "2377"]
+[EventDate "2014.10.26"]
+[FEN "8/p4pk1/2r5/6p1/1Rb1B1P1/P3RP1p/6rP/4K3 b - - 7 37"]
+[SetUp "1"]
+[Opening "Nimzo-Indian"]
+[Variation "classical, Noa variation, 5.cd ed"]
+[WhiteElo "2190"]
+[WhiteFideId "8609470"]
+
+{ Black to play and win. } 37...Bd5 $1 38.Re2 Bxe4 ( 38...Rc1+ $5 39.Kd2 Bxe4
+) 39.Rbxe4 Rc1+ 40.Kd2 Rh1 ( 40...Ra1 $5 ) 41.Ke3 Rhxh2 $19 0-1
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.22"]
+[Round "5.75"]
+[White "Iljin,T"]
+[Black "Tokhirjonova,Gulrukhbegim"]
+[Result "1-0"]
+[BlackElo "2160"]
+[BlackFideId "14203626"]
+[BlackTitle "WFM"]
+[Difficulty "2382"]
+[EventDate "2014.10.18"]
+[FEN "r5k1/5ppp/2bN3r/p3P3/3Q3P/1R3PPq/5K2/R7 w - - 1 33"]
+[SetUp "1"]
+[Opening "QGD Slav"]
+[Variation "Czech defence"]
+[WhiteElo "2388"]
+[WhiteFideId "14110180"]
+[WhiteTitle "IM"]
+
+{ White to play and win. } 33.Qa7 $3 Rf8 34.Rb8 Qd7 35.Rxf8+ Kxf8 36.Qb8+ Ke7
+37.Rd1 ( 37.Rxa5 $5 $18 ) 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.21"]
+[Round "4.98"]
+[White "Ovchinnikov,Vsevolod"]
+[Black "Sheynin,I"]
+[Result "1-0"]
+[BlackElo "2030"]
+[BlackFideId "4186230"]
+[Difficulty "2385"]
+[EventDate "2014.10.18"]
+[FEN "2kr2nr/ppp1q3/2n2p1b/2N4p/2Pp1B1P/3Q2P1/PP2PPKN/R4R2 w - - 8 17"]
+[SetUp "1"]
+[Opening "QGD"]
+[Variation "Albin counter-gambit, 5.g3"]
+[WhiteElo "2272"]
+[WhiteFideId "24176842"]
+[WhiteTitle "FM"]
+
+{ White to play and win. } 17.Qf5+ $1 Kb8 18.Nxb7 $1 Kxb7 19.Bxh6 $1 Nxh6
+20.Qb5+ Kc8 21.Qxc6 $18 1-0
+
+[Event "Chigorin Memorial 2014"]
+[Site "St Petersburg RUS"]
+[Date "2014.10.23"]
+[Round "6.90"]
+[White "Khadzhiev,Valery"]
+[Black "Tseitlin,Ma"]
+[Result "0-1"]
+[BlackElo "2320"]
+[BlackFideId "2800128"]
+[BlackTitle "GM"]
+[Difficulty "2469"]
+[EventDate "2014.10.18"]
+[FEN "5k2/5p2/1p3n2/3p2p1/3P3p/3qPP1P/r2N2R1/4Q2K b - - 5 38"]
+[SetUp "1"]
+[Opening "King's Indian"]
+[Variation "East Indian defence"]
+[WhiteElo "2134"]
+[WhiteFideId "34154601"]
+
+{ Black to play and win. } 38...Qc3 $1 39.Kh2 Nh5 40.f4 Ng3 $19 0-1
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.14"]
+[Round "1"]
+[White "Mephisto X"]
+[Black "Psion"]
+[Result "0-1"]
+
+1. d4 d5 2. c4 dxc4 3. Nf3 a6 4. e3 Bg4 5. Bxc4 e6 6. h3 Bh5 7. Nc3 Nf6 8. O-O
+c5 9. dxc5 Nc6 10. Na4 Qc7 11. Be2 Rd8 12. Qc2 Be7 13. b3 Bg6 14. Qc4 Na5 15.
+Qf4 Qxf4 16. exf4 Nc6 17. Be3 Nd5 18. Bd2 O-O 19. Ne5 Nd4 20. Bc4 Be4 21. Ba5
+Rc8 22. Rad1 Nc2 23. Nd7 Rfe8 24. Nab6 Nxb6 25. Bxb6 Nb4 26. Ba5 Nc2 27. b4
+Bd8 28. Bb3 Bxa5 29. bxa5 h6 30. Rd6 Rc7 31. Rfd1 Re7 32. Ne5 h5 33. c6 Na3
+34. f5 Bxf5 35. cxb7 Rxb7 36. Rxa6 Rb5 37. Rd8+ Kh7 38. Nd7 Kh6 39. f4 g5 40.
+fxg5+ Kxg5 41. Rg8+ Kf4 42. Nf6 h4 43. Raa8 Rc7 44. Ne8 Rd7 45. Rh8 Rd2 46.
+Ra7 Kg3 47. Rg8+ Bg6 48. Rxf7 Rxg2+ 49. Kh1 Rg5 50. Rxg6 Rxg6 51. Rf6 Rg5 52.
+Nd6 Re2 53. Kg1 Nc2 54. Bxc2 Kxh3+ 55. Kf1 Rxc2 56. Nb7 Rgg2 57. Rf3+ Kh2 58.
+Rf2 Rcxf2+ 59. Ke1 Rxa2 60. Nc5 Rg1# 0-1
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.14"]
+[Round "1"]
+[White "Plymate"]
+[Black "Cyrus 68"]
+[Result "1/2-1/2"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 d6 6. Bg5 e6 7. Qd2 a6 8.
+O-O-O Bd7 9. f4 Be7 10. Nf3 b5 11. e5 b4 12. exf6 bxc3 13. Qxc3 gxf6 14. Bh4
+d5 15. Kb1 O-O 16. Nd4 Nxd4 17. Qxd4 Kh8 18. g4 a5 19. g5 Qc7 20. Rd3 Rfb8 21.
+Rb3 e5 22. Qxd5 Bc6 23. Qc4 Qd8 24. Rd3 Qb6 25. Rb3 Qd8 26. Rd3 Qb6 27. Rb3
+Qd8 1/2-1/2
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.14"]
+[Round "1"]
+[White "Kempelen"]
+[Black "Pandix"]
+[Result "1-0"]
+
+1. e4 e6 2. d4 d5 3. Nd2 c5 4. exd5 exd5 5. Ndf3 Nc6 6. Be2 Nf6 7. Bf4 Qb6 8.
+Nh3 Qxb2 9. Rb1 Qxa2 10. O-O cxd4 11. Nxd4 Nxd4 12. Qxd4 Qxc2 13. Bd3 Qc5 14.
+Rfe1+ Kd8 15. Qe5 Bxh3 16. gxh3 Qd6 17. Qxd6+ Bxd6 18. Bxd6 Kd7 19. Bf4 b6 20.
+Rbc1 Ne8 21. Bb5+ Kd8 22. Bc6 Rc8 23. Bxd5 Rxc1 24. Rxc1 f6 25. h4 h6 26. h5
+f5 27. Rc3 Nf6 28. Bf3 Nd7 29. Rc7 a5 30. Bc6 Nf6 31. Rb7 Rg8 32. Bd6 Nd7 33.
+Rxd7+ Kc8 34. Rb7 g6 35. Rb8# 1-0
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.15"]
+[Round "2"]
+[White "Cyrus 68"]
+[Black "Kempelen"]
+[Result "1-0"]
+
+1. d4 f5 2. Nc3 Nf6 3. Bg5 d5 4. a3 Nc6 5. e3 e6 6. Nb5 Be7 7. Bf4 O-O 8. Bxc7
+Qd7 9. Bf4 a6 10. Nc3 Ne4 11. Nxe4 dxe4 12. Qh5 g6 13. Qh6 Qd5 14. Ne2 e5 15.
+Nc3 Qd6 16. Bc4+ Be6 17. Bxe6+ Qxe6 18. d5 Qd6 19. Bg3 Na5 20. Bh4 Bxh4 21.
+Qxh4 Nc4 22. O-O-O Qb6 23. Na4 Qb5 24. b3 Qa5 25. Qe7 Rfe8 26. Qb4 Qxb4 27.
+axb4 Nd6 28. Rd2 Rac8 29. Rhd1 f4 30. g4 Re7 31. c4 b5 32. Nb6 fxe3 33. fxe3
+Rcc7 34. c5 Rf7 35. Rc2 Rb7 36. Ra2 Rbc7 37. Rxa6 Rf6 38. Kb1 Nc8 39. d6 Rc6
+40. d7 Rf8 41. Ra8 Na7 42. Rxf8+ Kg7 1-0
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.15"]
+[Round "2"]
+[White "Psion"]
+[Black "Plymate"]
+[Result "1-0"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 c5 5. dxc5 O-O 6. Nf3 Nc6 7. Bf4 Bxc5 8.
+e3 d5 9. Rd1 Qa5 10. a3 Rd8 11. b4 Nxb4 12. axb4 Bxb4 13. Rc1 Ne4 14. Be5 f6
+15. Bd4 e5 16. Nxe5 Nxc3 17. Bxc3 fxe5 18. cxd5 Bf5 19. Bxb4 Qxb4+ 20. Qc3
+Qxc3+ 21. Rxc3 Be4 22. f3 Bxd5 23. e4 Bf7 24. Rc7 b6 25. Ba6 Be6 26. O-O Rd7
+27. Rxd7 Bxd7 28. Rc1 Be8 29. Rc7 Kf8 30. g3 h5 31. h4 g6 32. Kf2 Bf7 33. Ke3
+Bb3 34. f4 exf4+ 35. Kxf4 Be6 36. Kg5 Bf7 37. Kf6 Bb3 38. Kxg6 Re8 39. Rxa7
+Rxe4 40. Kxh5 Ra4 41. Kg5 Bc4 42. Ra8+ Ke7 43. Bb7 Rxa8 44. Bxa8 Bd3 45. h5
+Ke6 46. h6 Ke5 47. Bc6 Bh7 48. Be8 b5 49. Bxb5 Ke6 50. Be8 Ke7 51. Bg6 Bg8 52.
+h7 1-0
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.15"]
+[Round "2"]
+[White "Chat"]
+[Black "Mephisto X"]
+[Result "0-1"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Nf3 Ngf6 6. Ng3 e6 7. Bd3 c5 8.
+O-O cxd4 9. Nxd4 Bc5 10. Nb3 O-O 11. Bd2 e5 12. Re1 Re8 13. c4 a5 14. Rc1 Bb6
+15. Be3 a4 16. Nd2 Bxe3 17. Rxe3 Qb6 18. Qc2 Nc5 19. Bf5 g6 20. Bxc8 Raxc8 21.
+Rce1 Ng4 22. R3e2 Ne6 23. Nf3 Nf4 24. Rd2 Qb4 25. Rc1 a3 26. b3 f5 27. Rcd1 e4
+28. Nh4 e3 29. fxe3 Nxe3 30. Qc1 Nxd1 31. Rxd1 Nd3 32. Qc2 Re1+ 33. Rxe1 Qxe1+
+34. Nf1 Nf4 35. g3 Re8 36. gxf4 Re2 37. Qxe2 Qxe2 0-1
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.16"]
+[Round "3"]
+[White "Kempelen"]
+[Black "Psion"]
+[Result "0-1"]
+
+1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. c5 Nd5 5. Nc3 e6 6. Nxd5 exd5 7. Nf3 Bxc5 8.
+d4 Bb4+ 9. Bd2 Bxd2+ 10. Qxd2 d6 11. O-O-O O-O 12. exd6 Qxd6 13. Qc2 Bg4 14.
+Bd3 Qh6+ 15. Qd2 Qxd2+ 16. Rxd2 Bxf3 17. gxf3 Re8 18. a3 Nc6 19. Bf5 Rad8 20.
+h4 Na5 21. Rd3 g6 22. Bg4 Re2 23. Rh2 f5 24. Bh3 Rde8 25. Rg2 Kf7 26. Rh2 Nc4
+27. Rb3 Re1+ 28. Kc2 R8e2+ 29. Kc3 Rc1+ 30. Kb4 Nxb2 31. Re3 Rd2 0-1
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.16"]
+[Round "3"]
+[White "Plymate"]
+[Black "Chat"]
+[Result "1-0"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Qb6 5. Nf3 Bd7 6. Be2 Nc6 7. O-O Be7 8. b3 f6
+9. Na3 cxd4 10. cxd4 fxe5 11. dxe5 Qa5 12. Nc2 Rc8 13. Be3 Qc7 14. Rc1 Nxe5
+15. Nxe5 Qxe5 16. Bd4 Qg5 17. Bh5+ Kd8 18. Bxa7 Bc5 19. Bxc5 Rxc5 20. Qd4 Rc7
+21. Be2 Nf6 22. Qb6 Kc8 23. Qa7 Kd8 24. Rfd1 e5 25. Qa8+ Bc8 26. Ne3 e4 27.
+Rxc7 Kxc7 28. Rc1+ Kb6 29. a4 d4 30. a5+ Qxa5 31. Nc4+ Kc6 32. Qxa5 1-0
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.17"]
+[Round "4"]
+[White "Psion"]
+[Black "Pandix"]
+[Result "1-0"]
+
+1. d4 e6 2. c4 Nf6 3. Nf3 Bb4+ 4. Bd2 c5 5. Bxb4 cxb4 6. a3 bxa3 7. Rxa3 O-O
+8. e3 d5 9. Nc3 Nc6 10. Bd3 dxc4 11. Bxc4 Na5 12. Bd3 Qb6 13. O-O Qxb2 14. Qa4
+Bd7 15. Qxa5 b6 16. Nd1 Qc1 17. Qc3 Rfc8 18. Qxc1 Rxc1 19. Nb2 Rcc8 20. Rfa1
+a5 21. Nc4 Rab8 22. Nfe5 Bc6 23. Nd6 Rc7 24. Rc1 Rd8 25. Nexf7 Rxd6 26. Nxd6
+Nd5 27. Be4 Bd7 28. Rxc7 Nxc7 29. Nc4 Nb5 30. Ra1 Nc3 31. Nxb6 Nxe4 32. Nxd7
+Kf7 33. Nc5 Nd6 34. Rxa5 Kf6 35. f4 Ke7 36. e4 1-0
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.17"]
+[Round "4"]
+[White "Chat"]
+[Black "Kempelen"]
+[Result "1-0"]
+
+1. d4 f5 2. h3 Nf6 3. g4 fxg4 4. hxg4 Nxg4 5. Qd3 Nf6 6. Rxh7 Nxh7 7. Qg6# 1-0
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.17"]
+[Round "4"]
+[White "Mephisto X"]
+[Black "Plymate"]
+[Result "1/2-1/2"]
+
+1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Nc6 5. Bg5 Be7 6. Bf4 Bb4+ 7. Nbd2 f6 8.
+exf6 Qxf6 9. Bxc7 Qxb2 10. Qc1 Qf6 11. Rb1 Qe7 12. Bg3 O-O 13. h3 Nf6 14. Bh4
+Qc5 15. Qc2 d5 16. Rc1 Ne4 17. cxd5 Qxd5 18. e3 Nxd2 19. Nxd2 Kh8 20. Qb2 Qa5
+21. Rc2 Bf5 22. Rc4 Be6 23. Rc2 Bf5 24. Rc4 Be6 25. Rc2 Bf5 1/2-1/2
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.18"]
+[Round "5"]
+[White "Kempelen"]
+[Black "Mephisto X"]
+[Result "0-1"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. d4 exd4 6. O-O Be7 7. Re1 O-O 8.
+e5 Ne8 9. Bf4 b5 10. Bb3 d5 11. Nxd4 Na5 12. Nc3 c5 13. Bxd5 cxd4 14. Bxa8
+dxc3 15. Qxd8 Bxd8 16. bxc3 Nc4 17. Rad1 Ba5 18. Rd3 Be6 19. Bb7 Nc7 20. Re2
+Rb8 21. Be4 Nb2 22. Rg3 Bxa2 23. h3 Be6 24. Rd2 Bb6 25. h4 a5 26. Kf1 a4 27.
+Ke2 a3 28. Bh6 Ne8 29. Be3 Bxe3 30. fxe3 a2 31. Rxg7+ Kxg7 32. Bf5 0-1
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.18"]
+[Round "5"]
+[White "Pandix"]
+[Black "Chat"]
+[Result "1-0"]
+
+1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. dxc5 Bxc5 8.
+O-O Bd7 9. e4 Nxe4 10. Nxe4 dxe4 11. Bxe4 f5 12. Bg5 Qb6 13. Bxc6 Bxc6 14. Qe2
+Bxf3 15. gxf3 Rc8 16. Kh1 Rc6 17. b4 Bf8 18. Qe5 Qc7 19. Bf4 Qxe5 20. Bxe5 Kd8
+21. Rfd1+ Ke7 22. Rd2 Ke8 23. Rad1 Ra6 24. Rd8+ Kf7 25. R1d7+ Kg6 26. Rxb7
+Rxa2 27. Re8 Ra6 28. b5 Ra1+ 29. Kg2 f4 30. Rxe6+ Kf5 31. Re8 Kg6 32. c4 Ra4
+33. Rc7 Ra2 34. h4 a6 35. b6 Kh5 36. b7 Rxf2+ 37. Kxf2 Bc5+ 38. Rxc5 Rxe8 39.
+Bxf4+ g5 40. Bxg5 Kg6 41. Rc8 Re6 42. b8=Q Kh5 43. Qf4 1-0
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.18"]
+[Round "5"]
+[White "Cyrus 68"]
+[Black "Psion"]
+[Result "1/2-1/2"]
+
+1. d4 d5 2. c4 dxc4 3. Nf3 a6 4. e3 Bg4 5. h3 Bh5 6. g4 Bg6 7. Ne5 Nd7 8. Nxg6
+hxg6 9. Bg2 c6 10. Nd2 Nb6 11. Qc2 e5 12. Nxc4 exd4 13. Qe4+ Be7 14. Ne5 dxe3
+15. Bxe3 Nd5 16. O-O-O Qc7 17. g5 Kf8 18. Bd2 Bd6 19. Rhe1 Nge7 20. Nc4 a5 21.
+Kb1 a4 22. Nxd6 Qxd6 23. a3 Qc7 24. Bb4 Nxb4 25. Qxb4 Rh5 26. f4 Rh4 27. Rd3
+Re8 28. Re4 Rh5 29. Qxa4 Rc8 30. Qb4 Ra8 31. Red4 Re8 32. Rd7 c5 33. Qc4 b5
+34. Qxb5 Qc8 35. Bb7 Qb8 36. Qxc5 Kg8 37. Rxe7 Rh4 38. Qe3 Rxe7 39. Qxe7 Qxf4
+40. Rf3 Qc4 41. Qe8+ Kh7 42. Rxf7 Rd4 43. Rxg7+ Kxg7 44. Qe1 Rd7 45. Bg2 Qb3
+46. Qc3+ Qxc3 47. bxc3 Rd2 48. Bb7 Rd3 49. Kc2 Rxh3 50. a4 Rg3 51. a5 Rxg5 52.
+a6 Ra5 53. c4 g5 54. Kb3 Kf6 55. Kb4 Ra2 56. Kb5 Rb2+ 57. Ka5 Ra2+ 58. Kb6
+Rb2+ 59. Kc7 Ra2 60. Kb8 Ke5 61. a7 Kd4 62. a8=R Rxa8+ 63. Bxa8 g4 64. c5 Kxc5
+1/2-1/2
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.19"]
+[Round "6"]
+[White "Chat"]
+[Black "Cyrus 68"]
+[Result "0-1"]
+
+1. g3 d5 2. Bg2 e5 3. d3 Nc6 4. f4 Nf6 5. fxe5 Nxe5 6. Nc3 d4 7. Ne4 Be7 8.
+Nxf6+ Bxf6 9. Nh3 O-O 10. O-O Ng4 11. Nf4 c6 12. Nh5 Bg5 13. Qe1 Ne3 14. Bxe3
+Bxe3+ 15. Kh1 Qb6 16. b4 Qb5 17. Nf4 Qg5 18. Nh3 Qh6 19. Ng1 Re8 20. a4 a6 21.
+a5 Bg4 22. Be4 Qh5 23. Ra2 f6 24. c3 dxc3 25. Qxc3 Rad8 26. Bf3 Qg5 27. Rc2
+Bd4 28. Qb3+ Be6 29. Qa4 Be5 30. Be4 Qh6 31. Kg2 Bb8 32. Bf5 Rd5 33. Bxe6+
+Rxe6 34. Nf3 Bd6 35. Rh1 Qe3 36. h3 Bxg3 37. Rf1 Bd6 38. Rh1 Rb5 39. Rb2 c5
+40. d4 Rxb4 41. Rxb4 Qxe2+ 42. Kg1 Bg3 43. Rh2 Qe3+ 0-1
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.19"]
+[Round "6"]
+[White "Mephisto X"]
+[Black "Pandix"]
+[Result "1-0"]
+
+1. d4 e6 2. c4 Nf6 3. Nc3 Bb4 4. Qc2 d6 5. a3 Bxc3+ 6. Qxc3 Nbd7 7. Bg5 h6 8.
+Bh4 g5 9. Bg3 O-O 10. f3 Nh5 11. e4 Nxg3 12. hxg3 Qf6 13. Bd3 e5 14. Ne2 exd4
+15. Nxd4 Ne5 16. Bc2 c5 17. Nb5 a6 18. Nc7 Rb8 19. Nd5 Qe6 20. f4 gxf4 21.
+gxf4 Ng4 22. Qf3 f5 23. O-O-O Kh7 24. exf5 Qg8 25. Ne7 Qf7 26. Qxg4 1-0
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.19"]
+[Round "6"]
+[White "Plymate"]
+[Black "Kempelen"]
+[Result "1-0"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bc5 4. c3 f5 5. d4 fxe4 6. Bxc6 dxc6 7. Nfd2 Bd6 8.
+dxe5 e3 9. fxe3 Bc5 10. Qh5+ g6 11. Qf3 Qh4+ 12. g3 Qh3 13. Ne4 Bg4 14. Qf1
+Be7 15. Qxh3 Bxh3 16. Nf2 Be6 17. e4 O-O-O 18. Be3 h5 19. Nd2 Nh6 20. O-O a5
+21. Bxh6 Rxh6 22. Nb3 a4 23. Nd4 Bc4 24. Rfe1 c5 25. Nf3 g5 26. Red1 Rxd1+ 27.
+Rxd1 Rb6 28. Nd2 Be6 29. b3 axb3 30. axb3 g4 31. Ra1 Bg5 32. Ra2 Bh6 33. Nd1
+Bg7 34. Ne3 Kd7 35. Ra5 Bxe5 36. Rxc5 Kd6 37. b4 Bf6 38. e5+ Bxe5 39. Nec4+
+Ke7 1-0
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.20"]
+[Round "7"]
+[White "Pandix"]
+[Black "Plymate"]
+[Result "0-1"]
+
+1. d4 Nf6 2. Nf3 d5 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. dxc5 Bxc5 8.
+O-O O-O 9. e4 Qc7 10. Qe2 Bd6 11. Re1 Ng4 12. h3 Nge5 13. Nxe5 Nxe5 14. exd5
+exd5 15. Bc2 Re8 16. Qh5 g6 17. Qg5 Qe7 18. Qxe7 Rxe7 19. g4 Bd7 20. f4 Nc6
+21. Nf3 Rxe1+ 22. Nxe1 d4 23. Nf3 dxc3 24. bxc3 Na5 25. Ne5 Bxe5 26. fxe5 Rc8
+27. Bd2 Nc4 28. Bf4 Na3 29. Rd1 Bxg4 30. hxg4 Nxc2 31. Bh6 b5 32. Kf2 Na3 33.
+Ke2 a6 34. Rd5 Nb1 35. Rd6 Nxc3+ 36. Kf3 Nxa2 37. Rxa6 Nb4 38. Rd6 Nc2 39. Kf2
+Re8 40. Rd5 Na3 41. Kg3 b4 42. Rc5 b3 43. Bc1 Nc2 44. Bb2 Rb8 45. g5 Ne3 46.
+Rc1 h5 47. gxh6 Nf5+ 48. Kf4 Nxh6 49. Rc4 Nf5 50. Ra4 Kf8 51. Ra7 Rb4+ 52. Kg5
+Rb6 53. Rc7 Ke8 54. Kf4 Rb4+ 55. Kg5 Ne3 56. Ra7 Nc4 57. Bc3 b2 58. Ra8+ Kd7
+59. Ra7+ Ke6 60. Ra6+ Kd5 61. Bxb2 Rxb2 62. e6 fxe6 63. Kxg6 Ke5 64. Ra4 Rg2+
+65. Kf7 Nd6+ 66. Ke7 Rg7+ 67. Kd8 Nb7+ 68. Ke8 Nc5 69. Ra2 Nd3 70. Re2+ Kf6
+71. Kd8 Ne5 0-1
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.20"]
+[Round "7"]
+[White "Cyrus 68"]
+[Black "Mephisto X"]
+[Result "1-0"]
+
+1. d4 d5 2. Nc3 c6 3. e4 dxe4 4. Nxe4 Nd7 5. Bc4 Ngf6 6. Ng5 e6 7. Qe2 Nb6 8.
+Bd3 h6 9. N5f3 c5 10. dxc5 Nbd7 11. b4 b6 12. Nd4 Nd5 13. Ngf3 bxc5 14. bxc5
+Bxc5 15. O-O Qb6 16. Nb3 Bb4 17. c4 Nc3 18. Qc2 Na4 19. Be3 Qc7 20. Bd4 e5 21.
+Qe2 Bc3 22. Bxc3 Nxc3 23. Qe3 Na4 24. Rac1 Nb2 25. Be4 Rb8 26. Bd5 Ba6 27. Na5
+Qxa5 28. Nxe5 Qc5 29. Qg3 Rb6 30. Rfe1 Nxe5 31. Qxg7 Qf8 32. Qxe5+ Kd8 33.
+Bxf7 Nd3 34. Rcd1 Rd6 35. Qa5+ Rb6 36. Rxd3+ Kc8 37. Be6+ Kb8 38. Qe5+ Ka8 39.
+Bd5+ Bb7 40. c5 Bxd5 41. cxb6 Bb7 42. Qa5 a6 43. Qc3 Rg8 44. g3 Qf5 45. Red1
+Rc8 46. Rd8 Qh3 47. f3 Qe6 48. R1d6 Qf5 49. g4 Qb1+ 50. Kg2 1-0
+
+
+[Event "7th World Microcomputer Chess Championship"]
+[Site "Rome, Italy"]
+[Date "1987.09.20"]
+[Round "7"]
+[White "Psion"]
+[Black "Chat"]
+[Result "1-0"]
+
+1. c4 g6 2. d4 Bg7 3. Nc3 Nf6 4. Bg5 d6 5. e3 Nc6 6. Be2 O-O 7. Nf3 Bf5 8. O-O
+Ne4 9. Nxe4 Bxe4 10. Nd2 Bf5 11. d5 Ne5 12. e4 Bd7 13. Rc1 f5 14. Qb3 fxe4 15.
+Nxe4 b6 16. Qe3 Bf5 17. Nc3 Rf7 18. f4 Ng4 19. Bxg4 Bxg4 20. h3 Bf5 21. Rce1
+Bf8 22. Rf2 Qe8 23. Rfe2 c6 24. g4 Bc8 25. Qe4 Bd7 26. dxc6 Bxc6 27. Nd5 Bxd5
+28. Qxd5 Kh8 29. Qxd6 exd6 30. Rxe8 Rxe8 31. Rxe8 Kg7 32. Re4 h6 33. Bh4 h5
+34. b3 Kh7 35. Bg5 hxg4 36. hxg4 Bh6 37. Bxh6 Kxh6 38. Kg2 Kg7 39. Kg3 Rd7 40.
+f5 a5 41. fxg6 Kxg6 42. Re8 d5 43. Re6+ Kf7 44. cxd5 Rxd5 45. Rxb6 Ke7 46. Kh4
+Rd2 47. a4 Rd8 48. Rb5 Ra8 49. g5 Ke6 50. Kh5 Ra7 51. g6 Kd6 52. Kh6 Ra8 53.
+g7 Kc6 54. Kh7 Kd6 55. g8=Q Rxg8 56. Kxg8 Kc7 57. b4 axb4 58. a5 Kd6 59. a6
+Kc6 60. Rxb4 Kc5 1-0

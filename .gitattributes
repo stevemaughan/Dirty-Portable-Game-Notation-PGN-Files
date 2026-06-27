@@ -1,0 +1,15 @@
+# IMPORTANT: the PGN files in this repo encode *deliberate, exact bytes* —
+# specific text encodings, BOMs, mixed/legacy line endings (LF / CRLF / CR),
+# UTF-16, and even embedded NUL bytes. Git's automatic line-ending and text
+# normalization would corrupt the very thing these fixtures test.
+#
+# Default first: let git normalize ordinary text files to LF in the repo.
+# This MUST come before the binary rule below, because when several patterns
+# match a file the LAST one wins — so the specific *.pgn rule has to be able to
+# override this wildcard.
+* text=auto
+
+# Treat ALL .pgn files as binary so git stores them byte-for-byte and performs
+# NO end-of-line or encoding normalization. (Listed AFTER the wildcard above so
+# it wins for .pgn files.)
+*.pgn binary

@@ -1,0 +1,31 @@
+[Event "LEAD_IN"]
+[Site "Memphis USA"]
+[Date "2026.01.01"]
+[Round "1"]
+[White "Alpha"]
+[Black "Beta"]
+[Result "1-0"]
+
+1. e4 e5 2. Bc4 Nc6 3. Qh5 Nf6 4. Qxf7# 1-0
+
+[Event "DIRTY"]
+[Site "Memphis USA"]
+[Date "2026.01.01"]
+[Round "1"]
+[White "Alpha"]
+[Black "Beta"]
+[Result "*"]
+[WhiteElo "2510"]
+[ECO "C65"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Nd6 6. Bxc6 dxc
+
+[Event "RECOVERY_CHECK"]
+[Site "Memphis USA"]
+[Date "2026.01.01"]
+[Round "1"]
+[White "Alpha"]
+[Black "Beta"]
+[Result "0-1"]
+
+1. f3 e5 2. g4 Qh4# 0-1

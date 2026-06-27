@@ -1,0 +1,31 @@
+# --- Project-specific ---
+# Local working notes for Claude Code (kept out of the public repo by request)
+CLAUDE.md
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*~
+
+# Note: 03. Output/ is intentionally committed — the generated PGN files ARE
+# the deliverable (test fixtures). They are not ignored.
