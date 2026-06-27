@@ -32,7 +32,7 @@ Two independent suites are generated:
 
 ## Repository layout
 
-```
+```text
 01. Source/     Clean inputs + the PGN specification
   Tactics.pgn       96 tactics puzzles (each from a mid-game FEN; comments, NAGs, RAV)
   WMcc1987.pgn      20 complete games (plain movetext, all three result types)
@@ -48,8 +48,8 @@ Two independent suites are generated:
 The clean source combines to **116 games** (96 + 20), which is the baseline
 game-count for checking whether a dirty file drops or splits games.
 
-> **Folder names contain a `NN. ` prefix with a space** — quote paths in shell
-> commands (e.g. `"01. Source/Tactics.pgn"`).
+> **Folder names use a numbered `NN.` prefix followed by a space**, so paths
+> contain spaces — quote them in shell commands (e.g. `"01. Source/Tactics.pgn"`).
 
 ---
 
@@ -87,7 +87,7 @@ UTF-8) — making single-byte vs multi-byte decoding genuinely testable.
 [`MANIFEST.md`](03.%20Output/violations/MANIFEST.md). Each file contains exactly
 **three games**:
 
-```
+```text
 1. LEAD_IN         a clean game        (parser starts healthy)
 2. DIRTY           ONE specific defect (the actual test)
 3. RECOVERY_CHECK  a clean sentinel    (did the parser recover?)
@@ -195,6 +195,6 @@ BNF grammar, plus FEN and EPD.
 
 ## License
 
-No license is set yet. If you intend to publish, add a `LICENSE` file to define
-reuse terms. (Chess game scores are factual data; the PGN standard document is
-freely distributable per its own terms.)
+Released under the [MIT License](LICENSE) — permissive: free to use, copy,
+modify, and redistribute with attribution. (Chess game scores are factual data;
+the PGN standard document is freely distributable per its own terms.)
